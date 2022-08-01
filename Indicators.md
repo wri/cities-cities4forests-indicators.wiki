@@ -12,7 +12,7 @@ This project is focused on developing baseline indicators and related maps for s
 
 | Indicator core code | Indicator name | Related indicators | Status | Notebook |
 | ----- | ----- |----- |----- | ----- |
-| [GRE-1.1](##GRE-1.1: Expected extreme heat event hazard ) | Expected extreme heat event hazard (expected days above 35C in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-heat_hazard.ipynb)|
+| [GRE-1.1](#GRE-1.1) | Expected extreme heat event hazard (expected days above 35C in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-heat_hazard.ipynb)|
 | GRE-1.2 | % built land with high (3C+ above built mean) land surface temperature during hot season |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-LSTbyLULC.ipynb)|
 | GRE-1.3 | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-AlbedobyLULC.ipynb)|
 | GRE-1.4| percent of land with tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
