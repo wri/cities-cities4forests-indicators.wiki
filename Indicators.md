@@ -19,6 +19,7 @@ This project is focused on developing baseline indicators and related maps for s
 | [GRE-3.1](#gre-31-open-space-for-public-use) | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-BuiltupOpenSpace.ipynb)|
 | [GRE-3.2](#gre-32-access-to-public-open-space) | % population with access to public open space within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
 | [GRE-3.3](#gre-33-access-to-tree-cover) | % population with threshold level (10%+) of tree cover within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
+| [GRE-4.2](#gre-42-extreme-precipitation-hazard) | Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-precip_hazard.ipynb)|
 | [GRE-4.5](#gre-45-vegetation-and-water-cover) | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-NDVI-NDWI_trends.ipynb)|
 
 
@@ -96,7 +97,7 @@ level and share of air pollutant emissions by pollutant and sector
 
 ## GRE-4.2: Extreme precipitation hazard
 ### Definition
-Expected extreme precipitation event hazard (in 2030?) and trend
+Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend
 ### Importance
 ### Methods
 
