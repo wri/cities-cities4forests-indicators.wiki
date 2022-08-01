@@ -25,6 +25,9 @@ This project is focused on developing baseline indicators and related maps for s
 # Indicator relevance and methods 
 
 ## GRE-1.1: Expected extreme heat event hazard 
+### Definition 
+Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting threshold between 2020 and 2050)
+
 ### Relevance
 Understanding the hazard presented by extreme heat and the likely future change of that hazard can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees--that can help mitigate its impacts. 
 
