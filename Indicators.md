@@ -37,14 +37,19 @@ This indicator uses data from the [NEX-GDDP climate projections](https://develop
 
 ## GRE-1.2: Land surface temperature
 ### Definition
-% built land with high (3C+ above built mean) land surface temperature during hot season
+Percent of built land with high land surface temperature during hot season (3C+ above mean for built land) 
+
 ### Importance
+Land surface temperature is closely correlated with near surface air temperature, which is how people experience heat. This metric can identify areas of the city exposed to above average heat. Such areas may be good candidates for heat mitigation measures such as tree planting or solar reflective surfaces. 
+
 ### Methods
+This indicator uses land surface temperature (LST) for each pixel in the area of interest calculated using the methods from [Ermida et al. 2020](https://doi.org/10.3390/rs12091471) and Landsat imagery as retrieved from Earth Engine. LST for the hottest time of year is calculated from a mosaic of cloud free Landsat images from the hottest 90 days from years 2015-2021 as determined from [NEX-GDDP](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP). Average and pixelwise LST is then retrieved for built land cover areas using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, areas that are 3 degrees Celsius or more above the area average are masked to calculate the percent of built area with high land surface temperature.  
 
 ## GRE-1.3: Surface reflectivity 
 ### Definition
-% built land with low (below 0.2 albedo) surface reflectivity 
+Percent of built land with low surface reflectivity (below 0.2 albedo)
 ### Importance
+This indicator can identify areas of the city with a high share of surfaces that retain excess heat. Surfaces with Low solar reflectivity (albedo) absorb heat and transfer it to immediate surroundings. Areas with a high share of low albedo surfaces may be candidates in which to install measures--such as solar reflective roofs and pavements, or trees--that will reduce the heat retained on surfaces or otherwise cool the immediate area. 
 ### Methods
 
 ## GRE-1.4: Tree cover
@@ -61,7 +66,7 @@ level and share of air pollutant emissions by pollutant and sector
 
 ## GRE-2.2: High pollution days
 ### Definition
-# of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
+Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 ### Importance
 ### Methods
 
