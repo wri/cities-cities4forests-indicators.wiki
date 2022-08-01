@@ -26,7 +26,7 @@ This project is focused on developing baseline indicators and related maps for s
 
 ## GRE-1.1: Expected extreme heat event hazard 
 ### Relevance
-Understanding the hazard presented by extreme heat can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees that can help mitigate its impacts. 
+Understanding the hazard presented by extreme heat and the likely future change of that hazard can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees--that can help mitigate its impacts. 
 
 ### Methods
-Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods).
+This indicator uses data from the NEX-GDDP climate projections retrieved from [Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP), a given location, and two selected years to calculate the expected number of days that have a high temperature of 35 Celsius or greater for each year and the percentage change between years. Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods). 
