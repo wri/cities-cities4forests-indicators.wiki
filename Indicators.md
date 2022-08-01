@@ -1,11 +1,11 @@
 # Introduction
 
-This project is focused on developing baseline indicators and related maps for several Cities4Forests cities. Selected indicators are in five themes related to urban trees: 
-- Health - heat
-- Health - air quality
-- Greenspace access
-- Flooding
-- Climate change mitigation
+This project is focused on developing baseline indicators and related maps for several Cities4Forests cities. Selected indicators are in five themes related to urban greenspaces and trees: 
+- Health - heat (GRE-1)
+- Health - air quality (GRE-2)
+- Greenspace access (GRE-3)
+- Flooding (GRE-4)
+- Climate change mitigation (GRE-5)
 
 
 ## Indicators status and notebooks
