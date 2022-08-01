@@ -12,7 +12,7 @@ This project is focused on developing baseline indicators and related maps for s
 
 | Indicator core code | Indicator name | Related indicators | Status | Notebook |
 | ----- | ----- |----- |----- | ----- |
-| [GRE-1.1](#gre-11-expected-extreme-heat-event-hazard) | Expected extreme heat event hazard (expected days above 35C in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-heat_hazard.ipynb)|
+| [GRE-1.1](#gre-11-extreme-heat-hazard) | Expected extreme heat event hazard (expected days above 35C in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-heat_hazard.ipynb)|
 | [GRE-1.2](#gre-12-land-surface-temperature) | % built land with high (3C+ above built mean) land surface temperature during hot season |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-LSTbyLULC.ipynb)|
 | [GRE-1.3](#gre-13-surface-reflectivity) | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-AlbedobyLULC.ipynb)|
 | [GRE-1.4](#gre-14-tree-cover) | % built land without tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-TreeCoverbyLULC.ipynb)|
@@ -22,13 +22,13 @@ This project is focused on developing baseline indicators and related maps for s
 | [GRE-4.5](#gre-45-vegetation-and-water-cover) | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-urbanshift/blob/emackres-patch-1/baseline-indicators/greenspace/scripts/Greenspace-NDVI-NDWI_trends.ipynb)|
 
 
-# Indicator relevance and methods 
+# Indicator definition, importance and methods 
 
-## GRE-1.1: Expected extreme heat event hazard 
+## GRE-1.1: Extreme heat hazard 
 ### Definition 
 Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting 35C threshold between 2020 and 2050)
 
-### Relevance
+### Importance
 Understanding the hazard presented by extreme heat and the likely future change of that hazard can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees--that can help mitigate its impacts. 
 
 ### Methods
@@ -37,42 +37,105 @@ This indicator uses data from the [NEX-GDDP climate projections](https://develop
 ## GRE-1.2: Land surface temperature
 ### Definition
 % built land with high (3C+ above built mean) land surface temperature during hot season
-### Relevance
+### Importance
 ### Methods
 
 ## GRE-1.3: Surface reflectivity 
 ### Definition
 % built land with low (below 0.2 albedo) surface reflectivity 
-### Relevance
+### Importance
 ### Methods
 
 ## GRE-1.4: Tree cover
 ### Definition
 % built land without tree cover
-### Relevance
+### Importance
+### Methods
+
+## GRE-2.1: 
+### Definition
+### Importance
+### Methods
+
+## GRE-2.2: 
+### Definition
+### Importance
+### Methods
+
+## GRE-2.3: 
+### Definition
+### Importance
 ### Methods
 
 ## GRE-3.1: Open space for public use
 ### Definition
 % built-up area that is open space for public use
-### Relevance
+### Importance
 ### Methods
 
 ## GRE-3.2: Access to public open space
 ### Definition
 % population with access to public open space within walking distance (400m)
-### Relevance
+### Importance
 ### Methods
 
 ## GRE-3.3: Access to tree cover 
 ### Definition
 % population with threshold level (10%+) of tree cover within walking distance (400m)
-### Relevance
+### Importance
 ### Methods
 
-## GRE-4.5: Vegetation and water cover 
+## GRE-4.1: Flood exposure
 ### Definition
-Trends (significant loss or gain) of vegetation and water cover 
-### Relevance
+% built land cover exposed to coastal or riverine flooding and trend
+### Importance
 ### Methods
 
+## GRE-4.2: Extreme precipitation hazard
+### Definition
+Expected extreme precipitation event hazard (in 2030?) and trend
+### Importance
+### Methods
+
+## GRE-4.3: Land near flood plains
+### Definition
+% built land cover within less than (10m) height above nearest drainage
+### Importance
+### Methods
+
+## GRE-4.4: Impervious surfaces
+### Definition
+% built land cover with impervious surfaces
+### Importance
+### Methods
+
+## GRE-4.5: Vegetation cover 
+### Definition
+% built land cover with vegetation cover
+Trends (significant loss or gain) of vegetation and water cover 
+### Importance
+### Methods
+
+## GRE-4.6: Riparian vegetation
+### Definition
+% riparian zone with vegetation cover
+### Importance
+### Methods
+
+## GRE-4.7: Vulnerable steep slopes
+### Definition
+% steep slopes without vegetation cover
+### Importance
+### Methods
+
+## GRE-5.1: Greenhouse gas emissions
+### Definition
+Level and share of GHG emissions by pollutant and sector
+### Importance
+### Methods
+
+## GRE-5.2: Climate change impact of trees
+### Definition
+Carbon flux from trees as percent of all emissions/sinks
+### Importance
+### Methods
