@@ -26,10 +26,51 @@ This project is focused on developing baseline indicators and related maps for s
 
 ## GRE-1.1: Expected extreme heat event hazard 
 ### Definition 
-Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting threshold between 2020 and 2050)
+Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting 35C threshold between 2020 and 2050)
 
 ### Relevance
 Understanding the hazard presented by extreme heat and the likely future change of that hazard can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees--that can help mitigate its impacts. 
 
 ### Methods
 This indicator uses data from the [NEX-GDDP climate projections](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP) retrieved from Earth Engine, a given location, and two selected years to calculate the expected number of days that have a high temperature of 35 Celsius or greater for each year and the percentage change between years. Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods). 
+
+## GRE-1.2: Built land with high land surface temperature
+### Definition
+% built land with high (3C+ above built mean) land surface temperature during hot season
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
+
+## GRE-1.1: Expected extreme heat event hazard 
+### Definition
+### Relevance
+### Methods
