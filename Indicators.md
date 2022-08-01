@@ -25,7 +25,8 @@ This project is focused on developing baseline indicators and related maps for s
 # Indicator relevance and methods 
 
 ## GRE-1.1: Expected extreme heat event hazard 
-#### Relevance
-lslkdkj
+### Relevance
+Understanding the hazard presented by extreme heat can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees that can help mitigate its impacts. 
 
-Methods
+### Methods
+Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods).
