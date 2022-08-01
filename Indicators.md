@@ -52,18 +52,21 @@ This indicator uses data from the [NEX-GDDP climate projections](https://develop
 ### Importance
 ### Methods
 
-## GRE-2.1: 
+## GRE-2.1: Air pollutant emissions
 ### Definition
+level and share of air pollutant emissions by pollutant and sector
 ### Importance
 ### Methods
 
-## GRE-2.2: 
+## GRE-2.2: High pollution days
 ### Definition
+# of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 ### Importance
 ### Methods
 
-## GRE-2.3: 
+## GRE-2.3: PM2.5 exposure 
 ### Definition
+% population exposed to annual average PM 2.5 concentrations above WHO standards
 ### Importance
 ### Methods
 
