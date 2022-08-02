@@ -1,11 +1,11 @@
 # Introduction
 
 This project is focused on developing baseline indicators and related maps for several Cities4Forests cities. Selected indicators are in five themes related to urban greenspaces and trees: 
-- [Health: heat (GRE-1)](#gre-1-health---heat)
-- [Health: air quality (GRE-2)](#gre-2-health---air-quality)
-- [Greenspace access (GRE-3)](#gre-3-greenspace-access)
-- [Flooding (GRE-4)](#gre-4-flooding)
-- [Climate change mitigation (GRE-5)](#gre-5-climate-change-mitigation)
+1. [Health: heat (GRE-1)](#gre-1-health---heat)
+2. [Health: air quality (GRE-2)](#gre-2-health---air-quality)
+3. [Greenspace access (GRE-3)](#gre-3-greenspace-access)
+4. [Flooding (GRE-4)](#gre-4-flooding)
+5. [Climate change mitigation (GRE-5)](#gre-5-climate-change-mitigation)
 
 
 ## Indicators status and notebooks
@@ -53,6 +53,7 @@ Percent of built land with low surface reflectivity (below 0.2 albedo)
 #### Importance
 This indicator can identify areas of the city with a high share of surfaces that retain excess heat. Surfaces with Low solar reflectivity (albedo) absorb heat and transfer it to immediate surroundings. Areas with a high share of low albedo surfaces may be candidates in which to install measures--such as solar reflective roofs and pavements, or trees--that will reduce the heat retained on surfaces or otherwise cool the immediate area. 
 #### Methods
+
 
 ### GRE-1.4: Tree cover
 #### Definition
