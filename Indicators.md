@@ -25,8 +25,10 @@ This project is focused on developing baseline indicators and related maps for s
 
 # Indicator definition, importance and methods 
 
-## GRE-1.1: Extreme heat hazard 
-### Definition 
+## Health - heat
+
+### GRE-1.1: Extreme heat hazard 
+#### Definition 
 Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting 35C threshold between 2020 and 2050)
 
 ### Importance
