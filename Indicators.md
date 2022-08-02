@@ -107,7 +107,7 @@ Percent of population with access to public open space within walking distance (
 Availability of open space in a city is also a function of its ease of access and who does or does not have easy access. As a result, spatial distribution of open space across the city and its alignment with the location of population, and its accessibility within walking distance (commonly defined at 400 meters) is a critical indicator to understand how many city residents are well served by open space. 
 
 #### Methods
-This indicator makes use of gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as accessed on Earth Engine. The open space polygons retrieved from OpenStreetMap are buffered by 400 meters to derived recreation catchment areas. The population within those recreation catchment areas is calculated and then converted to percent by dividing that value by the total population of the area of interest. 
+This indicator makes use of gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as accessed on Earth Engine. The open space polygons retrieved from OpenStreetMap are buffered by 400 meters to derive recreation catchment areas. The population within those recreation catchment areas is calculated and then converted to percent by dividing that value by the total population of the area of interest. 
 
 ### GRE-3.3: Access to tree cover 
 #### Definition
