@@ -92,14 +92,22 @@ Percent of population exposed to annual average PM 2.5 concentrations above WHO 
 ### GRE-3.1: Open space for public use
 #### Definition
 Percent of built-up area that is open space for public use
+
 #### Importance
+Availability and area of public open space, such as parks, is a key indicator to assess quality of life for residents of a city. Open spaces provide recreation opportunities and can provide ecosystem services and habitat. Indicators of open space are included in the Sustainable Development Goals ([Indicator 11.7.1](https://unhabitat.org/sites/default/files/2020/11/metadata_on_sdg_indicator_11.7.1_02-2020_1.pdf)) and the [Singapore Index on Cities' Biodiversity](https://www.cbd.int/article/2021-singapore-index). 
+
 #### Methods
+This indicator uses polygon data on categories of open space as retrieved from OpenStreetMap in August 2022. The OpenStreetMap tags used to retrieve these areas are 'park', 'nature_reserve', 'common', 'playground', 'pitch', and 'track' in the 'leisure' category and 'protected_area' and 'national_park' in the 'boundary' category. Status as open space or non-open space for each pixel of built land are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, the count of masked pixels of open space is use to calculate the percent of built area that is open space.
 
 ### GRE-3.2: Access to public open space
 #### Definition
 Percent of population with access to public open space within walking distance (400m)
+
 #### Importance
+Availability of open space in a city is also a function of its ease of access and who does or does not have easy access. As a result, spatial distribution of open space across the city and its alignment with the location of population, and its accessibility within walking distance (commonly defined at 400 meters) is a critical indicator to understand how many city residents are well served by open space. 
+
 #### Methods
+This indicator makes use of global gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as accessed on Earth Engine. The open space polygons retrieved from OpenStreetMap are buffered by 400 meters to derived recreation catchment areas. The population within those recreation catchment areas is calculated and then converted to percent by dividing that value by the total population of the area of interest. 
 
 ### GRE-3.3: Access to tree cover 
 #### Definition
