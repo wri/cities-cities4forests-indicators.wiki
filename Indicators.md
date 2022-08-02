@@ -131,7 +131,10 @@ Percent of built land exposed to coastal or riverine flooding and trend
 #### Definition
 Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend (% change between 2020 and 2050 in mm of precipitation on the most extreme day)
 #### Importance
+Understanding the hazard presented by extreme precipitation and the likely future change of that hazard can inform the importance of planning for extreme precipitation events and investing in infrastructure--like trees and other vegetation--that can help mitigate their impacts.
+
 #### Methods
+This indicator uses data from the [NEX-GDDP climate projections](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP) retrieved from Earth Engine, a given location, and two selected years to calculate the expected millimeters of precipitation expected on the day with the largest amount of precipitation for each year and the percentage change between years. Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods).
 
 ### GRE-4.3: Land near flood plains
 #### Definition
