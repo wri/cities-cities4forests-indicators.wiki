@@ -29,7 +29,7 @@ This project is focused on developing baseline indicators and related maps for s
 
 ### GRE-1.1: Extreme heat hazard 
 #### Definition 
-Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting 35C threshold between 2020 and 2050)
+Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change between 2020 and 2050 in number of days meeting 35C threshold )
 
 #### Importance
 Understanding the hazard presented by extreme heat and the likely future change of that hazard can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees--that can help mitigate its impacts. 
@@ -50,14 +50,16 @@ This indicator uses land surface temperature (LST) for each pixel in the area of
 ### GRE-1.3: Surface reflectivity 
 #### Definition
 Percent of built land with low surface reflectivity (below 0.2 albedo)
+
 #### Importance
 This indicator can identify areas of the city with a high share of surfaces that retain excess heat. Surfaces with Low solar reflectivity (albedo) absorb heat and transfer it to immediate surroundings. Areas with a high share of low albedo surfaces may be candidates in which to install measures--such as solar reflective roofs and pavements, or trees--that will reduce the heat retained on surfaces or otherwise cool the immediate area. 
-#### Methods
 
+#### Methods
+This indicator uses pixelwise albedo values derived from [Sentinel-1](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR) as retrieved from Earth Engine using the algorithms defined in [Bonafoni & Sekertekin 2020](https://doi.org/10.1109/LGRS.2020.2967085). Annual mean albedo is calculated from cloud-free pixels from 2021. Values for built land cover areas only are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, pixels with albedo values below 0.2 are masked to calculate the percent of built area with low surface reflectivity.  
 
 ### GRE-1.4: Tree cover
 #### Definition
-% built land without tree cover
+Percent of built land without tree cover
 #### Importance
 #### Methods
 
@@ -65,7 +67,7 @@ This indicator can identify areas of the city with a high share of surfaces that
 
 ### GRE-2.1: Air pollutant emissions
 #### Definition
-level and share of air pollutant emissions by pollutant and sector
+Level and share of air pollutant emissions by pollutant and sector
 #### Importance
 #### Methods
 
@@ -77,7 +79,7 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 
 ### GRE-2.3: PM2.5 exposure 
 #### Definition
-% population exposed to annual average PM 2.5 concentrations above WHO standards
+Percent of population exposed to annual average PM 2.5 concentrations above WHO standards
 #### Importance
 #### Methods
 
@@ -85,19 +87,19 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 
 ### GRE-3.1: Open space for public use
 #### Definition
-% built-up area that is open space for public use
+Percent of built-up area that is open space for public use
 #### Importance
 #### Methods
 
 ### GRE-3.2: Access to public open space
 #### Definition
-% population with access to public open space within walking distance (400m)
+Percent of population with access to public open space within walking distance (400m)
 #### Importance
 #### Methods
 
 ### GRE-3.3: Access to tree cover 
 #### Definition
-% population with threshold level (10%+) of tree cover within walking distance (400m)
+Percent of population with threshold level (10%+) of tree cover within walking distance (400m)
 #### Importance
 #### Methods
 
@@ -105,13 +107,13 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 
 ### GRE-4.1: Flood exposure
 #### Definition
-% built land cover exposed to coastal or riverine flooding and trend
+Percent of built land exposed to coastal or riverine flooding and trend
 #### Importance
 #### Methods
 
 ### GRE-4.2: Extreme precipitation hazard
 #### Definition
-Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend
+Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend (% change between 2020 and 2050 in mm of precipitation on the most extreme day)
 #### Importance
 #### Methods
 
