@@ -2,10 +2,10 @@
 
 This project is focused on developing baseline indicators and related maps for several Cities4Forests cities. Selected indicators are in five themes related to urban greenspaces and trees: 
 - [Health: heat (GRE-1)](#health-heat)
-- Health: air quality (GRE-2)
-- Greenspace access (GRE-3)
-- Flooding (GRE-4)
-- Climate change mitigation (GRE-5)
+- [Health: air quality (GRE-2)](#health-air-quality)
+- [Greenspace access (GRE-3)](#greenspace-access)
+- [Flooding (GRE-4)](#flooding)
+- [Climate change mitigation (GRE-5)](#climate-change-mitigation)
 
 
 ## Indicators status and notebooks
@@ -60,6 +60,8 @@ This indicator can identify areas of the city with a high share of surfaces that
 #### Importance
 #### Methods
 
+## Health: air quality
+
 ### GRE-2.1: Air pollutant emissions
 #### Definition
 level and share of air pollutant emissions by pollutant and sector
@@ -78,6 +80,8 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 #### Importance
 #### Methods
 
+## Greenspace access
+
 ### GRE-3.1: Open space for public use
 #### Definition
 % built-up area that is open space for public use
@@ -95,6 +99,8 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 % population with threshold level (10%+) of tree cover within walking distance (400m)
 #### Importance
 #### Methods
+
+## Flooding
 
 ### GRE-4.1: Flood exposure
 #### Definition
@@ -138,6 +144,8 @@ Trends (significant loss or gain) of vegetation and water cover
 % steep slopes without vegetation cover
 #### Importance
 #### Methods
+
+## Climate change mitigation
 
 ### GRE-5.1: Greenhouse gas emissions
 #### Definition
