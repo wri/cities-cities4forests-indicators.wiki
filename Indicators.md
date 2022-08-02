@@ -65,7 +65,7 @@ Percent of built land without tree cover
 This indicator can identify areas of a city without significant tree cover and therefore lacking in shade and evapotranspiration that can reduce local heat. Areas with low tree cover may be candidates in which to install measures--such as trees, other vegetation, or solar reflective roofs and pavements--that will reduce the heat retained locally or otherwise cool the immediate area. 
 
 #### Methods
-This indicator uses tree 10-meter resolution tree cover data for 2020 from the [Trees in Mosaic Landscapes dataset](https://resourcewatch.org/data/explore/Trees-in-Mosaic-Landscapes) as retrieved from Earth Engine. Percent tree cover for each pixel of built land are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. This value for percent tree cover is then inverted to derive a value for percent of land without tree cover. 
+This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees in Mosaic Landscapes dataset](https://resourcewatch.org/data/explore/Trees-in-Mosaic-Landscapes) as retrieved from Earth Engine. Percent tree cover for each pixel of built land are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. This value for percent tree cover is then inverted to derive a value for percent of land without tree cover. 
 
 ## GRE-2: Health - air quality
 
@@ -107,13 +107,17 @@ Percent of population with access to public open space within walking distance (
 Availability of open space in a city is also a function of its ease of access and who does or does not have easy access. As a result, spatial distribution of open space across the city and its alignment with the location of population, and its accessibility within walking distance (commonly defined at 400 meters) is a critical indicator to understand how many city residents are well served by open space. 
 
 #### Methods
-This indicator makes use of global gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as accessed on Earth Engine. The open space polygons retrieved from OpenStreetMap are buffered by 400 meters to derived recreation catchment areas. The population within those recreation catchment areas is calculated and then converted to percent by dividing that value by the total population of the area of interest. 
+This indicator makes use of gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as accessed on Earth Engine. The open space polygons retrieved from OpenStreetMap are buffered by 400 meters to derived recreation catchment areas. The population within those recreation catchment areas is calculated and then converted to percent by dividing that value by the total population of the area of interest. 
 
 ### GRE-3.3: Access to tree cover 
 #### Definition
 Percent of population with threshold level (10%+) of tree cover within walking distance (400m)
+
 #### Importance
+Access to tree cover is also an important indicator of quality greenspace, whether it is public or private space. Privately maintained trees also provide a variety of public benefits from clean air to heat mitigation and shade. This indicator considers all trees within walking distance (400 meters) for each resident of the city as an indicator of the quality of greenspace that they interact with in an average day. 
+
 #### Methods
+This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees in Mosaic Landscapes dataset](https://resourcewatch.org/data/explore/Trees-in-Mosaic-Landscapes) and gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as retrieved from Earth Engine. A neighborhood reduction method using a circular kernel of 400 meters is applied to the tree cover layer to determine the percentage tree cover within 400 meters of each pixel in the area of interest. This results is then used to mask the population layer to only include pixels with at least 10% tree cover within 400 meters. The population of this masked population layer is then calculated and then converted to percent by dividing that value by the total population of the area of interest. 
 
 ## GRE-4: Flooding
 
