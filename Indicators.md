@@ -60,8 +60,12 @@ This indicator uses pixelwise albedo values derived from [Sentinel-1](https://de
 ### GRE-1.4: Tree cover
 #### Definition
 Percent of built land without tree cover
+
 #### Importance
+This indicator can identify areas of a city without significant tree cover and therefore lacking in shade and evapotranspiration that can reduce local heat. Areas with low tree cover may be candidates in which to install measures--such as trees, other vegetation, or solar reflective roofs and pavements--that will reduce the heat retained locally or otherwise cool the immediate area. 
+
 #### Methods
+This indicator uses tree 10-meter resolution tree cover data for 2020 from the [Trees in Mosaic Landscapes dataset](https://resourcewatch.org/data/explore/Trees-in-Mosaic-Landscapes) as retrieved from Earth Engine. Percent tree cover for each pixel of built land are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. This value for percent tree cover is then inverted to derive a value for percent of land without tree cover. 
 
 ## GRE-2: Health - air quality
 
