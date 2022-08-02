@@ -1,11 +1,11 @@
 # Introduction
 
 This project is focused on developing baseline indicators and related maps for several Cities4Forests cities. Selected indicators are in five themes related to urban greenspaces and trees: 
-- [Health: heat (GRE-1)](#health-heat)
-- [Health: air quality (GRE-2)](#health-air-quality)
-- [Greenspace access (GRE-3)](#greenspace-access)
-- [Flooding (GRE-4)](#flooding)
-- [Climate change mitigation (GRE-5)](#climate-change-mitigation)
+- [Health: heat (GRE-1)](#gre-1-health-heat)
+- [Health: air quality (GRE-2)](#gre-2-health-air-quality)
+- [Greenspace access (GRE-3)](#gre-3-greenspace-access)
+- [Flooding (GRE-4)](#gre-4-flooding)
+- [Climate change mitigation (GRE-5)](#gre-5-climate-change-mitigation)
 
 
 ## Indicators status and notebooks
@@ -25,7 +25,7 @@ This project is focused on developing baseline indicators and related maps for s
 
 # Indicator definition, importance and methods 
 
-## Health: heat
+## GRE-1: Health - heat
 
 ### GRE-1.1: Extreme heat hazard 
 #### Definition 
@@ -60,7 +60,7 @@ This indicator can identify areas of the city with a high share of surfaces that
 #### Importance
 #### Methods
 
-## Health: air quality
+## GRE-2: Health - air quality
 
 ### GRE-2.1: Air pollutant emissions
 #### Definition
@@ -80,7 +80,7 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 #### Importance
 #### Methods
 
-## Greenspace access
+## GRE-3: Greenspace access
 
 ### GRE-3.1: Open space for public use
 #### Definition
@@ -100,7 +100,7 @@ Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
 #### Importance
 #### Methods
 
-## Flooding
+## GRE-4: Flooding
 
 ### GRE-4.1: Flood exposure
 #### Definition
@@ -145,7 +145,7 @@ Trends (significant loss or gain) of vegetation and water cover
 #### Importance
 #### Methods
 
-## Climate change mitigation
+## GRE-5: Climate change mitigation
 
 ### GRE-5.1: Greenhouse gas emissions
 #### Definition
