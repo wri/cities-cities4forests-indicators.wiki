@@ -1,8 +1,8 @@
 # Introduction
 
 This project is focused on developing baseline indicators and related maps for several Cities4Forests cities. Selected indicators are in five themes related to urban greenspaces and trees: 
-- Health - heat (GRE-1)
-- Health - air quality (GRE-2)
+- Health: heat (GRE-1)
+- Health: air quality (GRE-2)
 - Greenspace access (GRE-3)
 - Flooding (GRE-4)
 - Climate change mitigation (GRE-5)
@@ -25,128 +25,128 @@ This project is focused on developing baseline indicators and related maps for s
 
 # Indicator definition, importance and methods 
 
-## Health - heat
+## Health: heat
 
 ### GRE-1.1: Extreme heat hazard 
 #### Definition 
 Expected extreme heat event hazard (expected days above 35C in 2050) and trend (% change in number of days meeting 35C threshold between 2020 and 2050)
 
-### Importance
+#### Importance
 Understanding the hazard presented by extreme heat and the likely future change of that hazard can inform the importance of planning for an extreme heat event and investing in infrastructure--like trees--that can help mitigate its impacts. 
 
-### Methods
+#### Methods
 This indicator uses data from the [NEX-GDDP climate projections](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP) retrieved from Earth Engine, a given location, and two selected years to calculate the expected number of days that have a high temperature of 35 Celsius or greater for each year and the percentage change between years. Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods). 
 
-## GRE-1.2: Land surface temperature
-### Definition
+### GRE-1.2: Land surface temperature
+#### Definition
 Percent of built land with high land surface temperature during hot season (3C+ above mean for built land) 
 
-### Importance
+#### Importance
 Land surface temperature is closely correlated with near surface air temperature, which is how people experience heat. This metric can identify areas of the city exposed to above average heat. Such areas may be good candidates for heat mitigation measures such as tree planting or solar reflective surfaces. 
 
-### Methods
+#### Methods
 This indicator uses land surface temperature (LST) for each pixel in the area of interest calculated using the methods from [Ermida et al. 2020](https://doi.org/10.3390/rs12091471) and Landsat imagery as retrieved from Earth Engine. LST for the hottest time of year is calculated from a mosaic of cloud free Landsat images from the hottest 90 days from years 2015-2021 as determined from [NEX-GDDP](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP). Average and pixelwise LST is then retrieved for built land cover areas using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, areas that are 3 degrees Celsius or more above the area average are masked to calculate the percent of built area with high land surface temperature.  
 
-## GRE-1.3: Surface reflectivity 
-### Definition
+### GRE-1.3: Surface reflectivity 
+#### Definition
 Percent of built land with low surface reflectivity (below 0.2 albedo)
-### Importance
+#### Importance
 This indicator can identify areas of the city with a high share of surfaces that retain excess heat. Surfaces with Low solar reflectivity (albedo) absorb heat and transfer it to immediate surroundings. Areas with a high share of low albedo surfaces may be candidates in which to install measures--such as solar reflective roofs and pavements, or trees--that will reduce the heat retained on surfaces or otherwise cool the immediate area. 
-### Methods
+#### Methods
 
-## GRE-1.4: Tree cover
-### Definition
+### GRE-1.4: Tree cover
+#### Definition
 % built land without tree cover
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-2.1: Air pollutant emissions
-### Definition
+### GRE-2.1: Air pollutant emissions
+#### Definition
 level and share of air pollutant emissions by pollutant and sector
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-2.2: High pollution days
-### Definition
+### GRE-2.2: High pollution days
+#### Definition
 Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-2.3: PM2.5 exposure 
-### Definition
+### GRE-2.3: PM2.5 exposure 
+#### Definition
 % population exposed to annual average PM 2.5 concentrations above WHO standards
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-3.1: Open space for public use
-### Definition
+### GRE-3.1: Open space for public use
+#### Definition
 % built-up area that is open space for public use
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-3.2: Access to public open space
-### Definition
+### GRE-3.2: Access to public open space
+#### Definition
 % population with access to public open space within walking distance (400m)
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-3.3: Access to tree cover 
-### Definition
+### GRE-3.3: Access to tree cover 
+#### Definition
 % population with threshold level (10%+) of tree cover within walking distance (400m)
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.1: Flood exposure
-### Definition
+### GRE-4.1: Flood exposure
+#### Definition
 % built land cover exposed to coastal or riverine flooding and trend
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.2: Extreme precipitation hazard
-### Definition
+### GRE-4.2: Extreme precipitation hazard
+#### Definition
 Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.3: Land near flood plains
-### Definition
+### GRE-4.3: Land near flood plains
+#### Definition
 % built land cover within less than (10m) height above nearest drainage
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.4: Impervious surfaces
-### Definition
+### GRE-4.4: Impervious surfaces
+#### Definition
 % built land cover with impervious surfaces
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.5: Vegetation cover 
-### Definition
+### GRE-4.5: Vegetation cover 
+#### Definition
 % built land cover with vegetation cover
 Trends (significant loss or gain) of vegetation and water cover 
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.6: Riparian vegetation
-### Definition
+### GRE-4.6: Riparian vegetation
+#### Definition
 % riparian zone with vegetation cover
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-4.7: Vulnerable steep slopes
-### Definition
+### GRE-4.7: Vulnerable steep slopes
+#### Definition
 % steep slopes without vegetation cover
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-5.1: Greenhouse gas emissions
-### Definition
+### GRE-5.1: Greenhouse gas emissions
+#### Definition
 Level and share of GHG emissions by pollutant and sector
-### Importance
-### Methods
+#### Importance
+#### Methods
 
-## GRE-5.2: Climate change impact of trees
-### Definition
+### GRE-5.2: Climate change impact of trees
+#### Definition
 Carbon flux from trees as percent of all emissions/sinks
-### Importance
-### Methods
+#### Importance
+#### Methods
