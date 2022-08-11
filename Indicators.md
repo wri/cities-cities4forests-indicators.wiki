@@ -16,21 +16,21 @@ This project is focused on developing baseline indicators and related maps for s
 | Heat | [GRE-1.2](#gre-12-land-surface-temperature) | % built land with high (3C+ above built mean) land surface temperature during hot season |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-LSTbyLULC.ipynb)|
 | Heat | [GRE-1.3](#gre-13-surface-reflectivity) | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-AlbedobyLULC.ipynb)|
 | Heat | [GRE-1.4](#gre-14-tree-cover) | % built land without tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-TreeCoverbyLULC.ipynb)|
-| Air quality| [GRE-2.1]() | Level and share of air pollutant emissions by pollutant and sector |  | | |
-| Air quality| [GRE-2.2]() | # of days air pollutants are above WHO standards (NO2, SO2, CO, O3) |  | | |
-| Air quality| [GRE-2.3]() | % population exposed to annual average PM 2.5 concentrations above WHO standards |  | | |
+| Air quality| GRE-2.1 | Level and share of air pollutant emissions by pollutant and sector |  | | |
+| Air quality| GRE-2.2 | # of days air pollutants are above WHO standards (NO2, SO2, CO, O3) |  | | |
+| Air quality| GRE-2.3 | % population exposed to annual average PM 2.5 concentrations above WHO standards |  | | |
 | Greenspace access | [GRE-3.1](#gre-31-open-space-for-public-use) | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-BuiltupOpenSpace.ipynb)|
 | Greenspace access | [GRE-3.2](#gre-32-access-to-public-open-space) | % population with access to public open space within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
 | Greenspace access | [GRE-3.3](#gre-33-access-to-tree-cover) | % population with threshold level (10%+) of tree cover within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
-| Flooding | [GRE-4.1]() | % built land cover exposed to coastal or riverine flooding and trend |  |  | |
+| Flooding | GRE-4.1 | % built land cover exposed to coastal or riverine flooding and trend |  |  | |
 | Flooding | [GRE-4.2](#gre-42-extreme-precipitation-hazard) | Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-precip_hazard.ipynb)|
-| Flooding | [GRE-4.3]() | % built land cover within less than 10m height above nearest drainage |  |  | |
-| Flooding | [GRE-4.4]() | % built land cover with impervious surfaces |  |  | |
+| Flooding | GRE-4.3 | % built land cover within less than 10m height above nearest drainage |  |  | |
+| Flooding | GRE-4.4 | % built land cover with impervious surfaces |  |  | |
 | Flooding | [GRE-4.5](#gre-45-vegetation-and-water-cover) | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-NDVI-NDWI_trends.ipynb)|
-| Flooding | [GRE-4.6]() | % riparian zone with vegetation cover |  |  | |
-| Flooding | [GRE-4.7]() | % steep slopes without vegetation cover |  |  | |
-| Climate mitigation | [GRE-5.1]() | Level and share of GHG emissions by pollutant and sector |  | | |
-| Climate mitigation | [GRE-5.2]() | Carbon flux from trees as percent of all emissions/sinks |  | | |
+| Flooding | GRE-4.6 | % riparian zone with vegetation cover |  |  | |
+| Flooding | GRE-4.7 | % steep slopes without vegetation cover |  |  | |
+| Climate mitigation | GRE-5.1 | Level and share of GHG emissions by pollutant and sector |  | | |
+| Climate mitigation | GRE-5.2 | Carbon flux from trees as percent of all emissions/sinks |  | | |
 
 # Indicator definition, importance and methods 
 
