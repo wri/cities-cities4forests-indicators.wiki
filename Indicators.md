@@ -91,15 +91,15 @@ We used Google Earth Engine for spatial subsetting against cities' administrativ
 
 | Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
 |------|------------|------------|------------|----------------|
-| Black carbon (BC) | yes | 460 | 1504 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) Table 8.A.6 |
+| Black carbon (BC) | yes | 460 | 1504 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) Table 8.A.6 |
 | Methane (CH<sub>4</sub>) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.1 |
-| Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.4 |
+| Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.4 |
 | Carbon dioxide (CO<sub>2</sub>) | yes | 1 | 1 | definition of GWP |
-| Nitrogen oxides (NO<sub>x</sub>) | yes | 19 | -10.34 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.3 |
+| Nitrogen oxides (NO<sub>x</sub>) | yes | 19 | -10.34 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.3 |
 | Sulfur dioxide (SO<sub>2</sub>) | no | NA | NA | NA |
-| Organic carbon (OC) | yes | -240 | -64.86 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.6 |
+| Organic carbon (OC) | yes | -240 | -64.86 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.6 |
 | Ammonia (NH<sub>3</sub>) | no | NA | NA | NA |
-| Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.5 | 
+| Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.5 | 
 
 ### GRE-2.2: High pollution days
 #### Definition
