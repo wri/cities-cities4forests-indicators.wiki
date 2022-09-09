@@ -135,6 +135,8 @@ For population, we used [WorldPop](https://www.worldpop.org/)'s 100m-resolution 
 
 For each district, we used Google Earth Engine to estimate the population in areas where the average PM<sub>2.5</sub> concentration for 2020 was above the [2021 WHO standard](https://www.who.int/publications/i/item/9789240034228) of 5 µg/m<sup>3</sup> (annual average). We divided this high-exposure population by the total district population to get the portion of the population exposed to dangerous levels of PM<sub>2.5</sub>.
 
+We also report each district's 2020 average PM<sub>2.5</sub> concentration as a percentage of the WHO standard. (The average is the annual average, averaged spatially over the area of the district.) For example, an average concentration of 15 µg/m<sup>3</sup> would be reported as 300% of the WHO standard.
+
 ## GRE-3: Greenspace access
 
 ### GRE-3.1: Open space for public use
