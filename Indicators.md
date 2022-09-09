@@ -109,8 +109,13 @@ Annual number of days air pollutants are above WHO standards
 
 | Pollutant species | WHO threshold |
 |-------------|-------------|
-| Nitrogen dioxide (NO<sub>2</sub>) | 25 $\mug/m<super>3</super> |
-
+| Nitrogen dioxide (NO<sub>2</sub>) | 25 µg/m<sup>3</sup> 24-hour average |
+| Sulfur dioxide (SO<sub>2</sub>) | 40 µg/m<sup>3</sup> 24-hour average |
+| Ozone (O<sub>3</sub> | 100 µg/m<sup>3</sup> 8-hour average* |
+| Carbon monoxide (CO) | 4 mg/m<sup>3</sup> 24-hour average |
+| Fine particulate matter (PM<sub>2.5</sub>) | 15 µg/m<sup>3</sup> 24-hour average |
+| Coarse particulate matter (PM<sub>10</sub> | 45 µg/m<sup>3</sup> 24-hour average |
+| * For the ozone calculations, we used data for the 9-hour window 6am-3pm |
 
 
 
