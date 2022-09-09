@@ -17,7 +17,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Heat | [GRE-1.3](#gre-13-surface-reflectivity) | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-AlbedobyLULC.ipynb)|
 | Heat | [GRE-1.4](#gre-14-tree-cover) | % built land without tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-TreeCoverbyLULC.ipynb)|
 | Air quality| GRE-2.1 | Level and change in air pollutant emissions by pollutant and sector |  | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb) |
-| Air quality| GRE-2.2 | # of days air pollutants are above WHO standards (NO2, SO2, CO, O3) |  | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-2-exceedance-days-air-pollution.ipynb) |
+| Air quality| GRE-2.2 | # of days air pollutants are above WHO standards |  | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-2-exceedance-days-air-pollution.ipynb) |
 | Air quality| GRE-2.3 | % population exposed to annual average PM 2.5 concentrations above WHO standards |  | | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-3-population-exposure-pm25.ipynb)|
 | Greenspace access | [GRE-3.1](#gre-31-open-space-for-public-use) | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-BuiltupOpenSpace.ipynb)|
 | Greenspace access | [GRE-3.2](#gre-32-access-to-public-open-space) | % population with access to public open space within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
@@ -103,9 +103,12 @@ We used Google Earth Engine for spatial subsetting against cities' administrativ
 
 ### GRE-2.2: High pollution days
 #### Definition
-Annual number of days air pollutants are above WHO standards
-#### Importance
+Annual number of days air pollutants are above WHO air quality standards
+#### Exposure to high concentrations of air pollutants increases the probability of developing serious health conditions, reduced lung function, increased susceptibility to respiratory infections, and aggravated asthma. Long-term exposure increases the probability of developing chronic conditions like stroke-susceptibility, heart disease, and cancer. This indicator can help public health officials determine which air pollutants are present at levels dangerous to human health, and for how many days each year the population is exposed to them.
 #### Methods
+Our data come from the [CAMS Global Reanalysis EAC4 dataset](https://www.ecmwf.int/en/forecasts/dataset/cams-global-reanalysis) of the Copernicus Atmosphere Monitoring Service (CAMS), which combines satellite monitoring of pollutant concentrations with atmospheric modeling to estimate concentrations near the earth's surface. The EAC4 data are provided at approximately 80 km spatial resolution.
+
+We report the number of days each city was estimated in 2020 to have a near-surface concentration of air pollutants that exceeds the [World Health Organization's 2021 standards for outdoor air pollutants](https://www.who.int/publications/i/item/9789240034228). The pollutants and standards are given in this table.
 
 | Pollutant species | WHO threshold |
 |-------------|-------------|
@@ -116,7 +119,6 @@ Annual number of days air pollutants are above WHO standards
 | Fine particulate matter (PM<sub>2.5</sub>) | 15 µg/m<sup>3</sup> 24-hour average |
 | Coarse particulate matter (PM<sub>10</sub> | 45 µg/m<sup>3</sup> 24-hour average |
 | * For the ozone calculations, we used data for the 9-hour window 6am-3pm |
-
 
 
 ### GRE-2.3: PM2.5 exposure 
