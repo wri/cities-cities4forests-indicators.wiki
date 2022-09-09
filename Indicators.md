@@ -104,7 +104,8 @@ We used Google Earth Engine for spatial subsetting against cities' administrativ
 ### GRE-2.2: High pollution days
 #### Definition
 Annual number of days air pollutants are above WHO air quality standards
-#### Exposure to high concentrations of air pollutants increases the probability of developing serious health conditions, reduced lung function, increased susceptibility to respiratory infections, and aggravated asthma. Long-term exposure increases the probability of developing chronic conditions like stroke-susceptibility, heart disease, and cancer. This indicator can help public health officials determine which air pollutants are present at levels dangerous to human health, and for how many days each year the population is exposed to them.
+#### Importance
+Exposure to high concentrations of air pollutants increases the probability of developing serious health conditions, reduced lung function, increased susceptibility to respiratory infections, and aggravated asthma. Long-term exposure increases the probability of developing chronic conditions like stroke-susceptibility, heart disease, and cancer. This indicator can help public health officials determine which air pollutants are present at levels dangerous to human health, and for how many days each year the population is exposed to them.
 #### Methods
 Our data come from the [CAMS Global Reanalysis EAC4 dataset](https://www.ecmwf.int/en/forecasts/dataset/cams-global-reanalysis) of the Copernicus Atmosphere Monitoring Service (CAMS), which combines satellite monitoring of pollutant concentrations with atmospheric modeling to estimate concentrations near the earth's surface. The EAC4 data are provided at approximately 80 km spatial resolution.
 
@@ -125,6 +126,8 @@ We report the number of days each city was estimated in 2020 to have a near-surf
 #### Definition
 Percent of population exposed to annual average PM 2.5 concentrations above WHO standards
 #### Importance
+Fine particulate matter (PM<sub>2.5</sub>) consists of very small particles that are smaller than 2.5 µm in diameter. (A typical human hair has a diameter of 50-70 µm.) PM<sub>2.5</sub> are released in combustion (including fuel combustion in vehicles and power plants, as well as naturally occurring fires), degradation of vehicle tires during use, and some chemical processes that occur in the atmosphere. PM<sub>2.5</sub> is a serious health concern, because the small size allows PM<sub>2.5</sub> particles to travel deep into human lungs, enter the bloodstream, and cause direct damage to internal organs. Long-term exposure to PM<sub>2.5</sub> leads to increased incidence of heart and lung diseases, cancers, and premature death. This indicator can help decision-makers determine how many of a city's residents face long-term exposure to dangerous levels of PM<sub>2.5</sub>, and in which neighborhoods these residents live.
+
 #### Methods
 
 ## GRE-3: Greenspace access
