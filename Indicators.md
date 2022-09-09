@@ -85,7 +85,7 @@ Level of air pollutant emissions by pollutant and sector
 Human activity contributes to air pollution and climate change through emission of gases from fuel combustion, industrial processes, and agriculture. This indicator can help decision-makers identify the most important pollutants emitted, and the activities responsible for the emissions. Because we report this indicator for three years (2010, 2015, and 2020), decision-makers can also see emission trends.
 
 #### Methods
-This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
+This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/) (Granier et al. 2019). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
 
 We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2015, of the the pollutant species in the table below. We also report emissions of the greenhouse gases, as total CO<sub>2</sub>e aggregated over sectors but still separately for each of the three years. We calculated CO<sub>2</sub>e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
 
@@ -101,14 +101,18 @@ We used Google Earth Engine for spatial subsetting against cities' administrativ
 | Ammonia (NH<sub>3</sub>) | no | NA | NA | NA |
 | Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) | 
 
-
-Data citation: Granier et al. 2019
-
 ### GRE-2.2: High pollution days
 #### Definition
-Number of days air pollutants are above WHO standards (NO2, SO2, CO, O3)
+Annual number of days air pollutants are above WHO standards
 #### Importance
 #### Methods
+
+| Pollutant species | WHO threshold |
+|-------------|-------------|
+| Nitrogen dioxide (NO<sub>2</sub>) | 25 $\mug/m<super>3</super> |
+
+
+
 
 ### GRE-2.3: PM2.5 exposure 
 #### Definition
