@@ -16,7 +16,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Heat | [GRE-1.2](#gre-12-land-surface-temperature) | % built land with high (3C+ above built mean) land surface temperature during hot season |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-LSTbyLULC.ipynb)|
 | Heat | [GRE-1.3](#gre-13-surface-reflectivity) | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-AlbedobyLULC.ipynb)|
 | Heat | [GRE-1.4](#gre-14-tree-cover) | % built land without tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-TreeCoverbyLULC.ipynb)|
-| Air quality| GRE-2.1 | Level and share of air pollutant emissions by pollutant and sector |  | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb) |
+| Air quality| GRE-2.1 | Level and change in air pollutant emissions by pollutant and sector |  | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb) |
 | Air quality| GRE-2.2 | # of days air pollutants are above WHO standards (NO2, SO2, CO, O3) |  | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-2-exceedance-days-air-pollution.ipynb) |
 | Air quality| GRE-2.3 | % population exposed to annual average PM 2.5 concentrations above WHO standards |  | | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-3-population-exposure-pm25.ipynb)|
 | Greenspace access | [GRE-3.1](#gre-31-open-space-for-public-use) | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-BuiltupOpenSpace.ipynb)|
@@ -80,9 +80,28 @@ This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees
 
 ### GRE-2.1: Air pollutant emissions
 #### Definition
-Level and share of air pollutant emissions by pollutant and sector
+Level of air pollutant emissions by pollutant and sector
 #### Importance
+Human activity contributes to air pollution and climate change through emission of gases from fuel combustion, industrial processes, and agriculture. This indicator can help decision-makers identify the most important pollutants emitted, and the activities responsible for the emissions. Because we report this indicator for three years (2010, 2015, and 2020), decision-makers can also see emission trends.
+
 #### Methods
+This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
+
+We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2015, of the the pollutant species in the table below. We also report emissions of the greenhouse gases, using the global warming potentials listed. GHG emissions are reported as total CO2e, aggregated over sectors but still separately for each of the three years. We report all emissions as tonnes/year.
+
+| Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
+| Black carbon (BC) | yes | 460 | 1504 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Methane (CH4) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Carbon dioxide (CO2) | yes | 1 | 1 | definition of GWP |
+| Nitrogen oxides (NOx) | yes | 19 | -10.34 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Sulfur dioxide (SO2) | no | NA | NA | NA |
+| Organic carbon (OC) | yes | -240 | -64.86 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Ammonia (NH3) | no | NA | NA | NA |
+| Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) | 
+
+
+Data citation: Granier et al. 2019
 
 ### GRE-2.2: High pollution days
 #### Definition
@@ -189,3 +208,9 @@ Level and share of GHG emissions by pollutant and sector
 Carbon flux from trees as percent of all emissions/sinks
 #### Importance
 #### Methods
+
+
+--------
+## References
+
+Granier, C., S. Darras, H. Denier van der Gon, J. Doubalova, N. Elguindi, B. Galle, M. Gauss, M. Guevara, J.-P. Jalkanen, J. Kuenen, C. Liousse, B. Quack, D. Simpson, K. Sindelarova [The Copernicus Atmosphere Monitoring Service global and regional emissions (April 2019 version)](https://www.doi.org/10.24380/d0bn-kx16)
