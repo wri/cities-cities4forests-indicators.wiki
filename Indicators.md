@@ -118,7 +118,7 @@ We report the number of days each city was estimated in 2020 to have a near-surf
 | Ozone (O<sub>3</sub>) | 100 µg/m<sup>3</sup> 8-hour average* |
 | Carbon monoxide (CO) | 4 mg/m<sup>3</sup> 24-hour average |
 | Fine particulate matter (PM<sub>2.5</sub>) | 15 µg/m<sup>3</sup> 24-hour average |
-| Coarse particulate matter (PM<sub>10</sub> | 45 µg/m<sup>3</sup> 24-hour average |
+| Coarse particulate matter (PM<sub>10</sub>) | 45 µg/m<sup>3</sup> 24-hour average |
 | * For the ozone calculations, we used data for the 9-hour window 6am-3pm |
 
 
