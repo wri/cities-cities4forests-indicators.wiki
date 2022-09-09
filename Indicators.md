@@ -16,7 +16,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Heat | [GRE-1.2](#gre-12-land-surface-temperature) | % built land with high (3C+ above built mean) land surface temperature during hot season |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-LSTbyLULC.ipynb)|
 | Heat | [GRE-1.3](#gre-13-surface-reflectivity) | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-AlbedobyLULC.ipynb)|
 | Heat | [GRE-1.4](#gre-14-tree-cover) | % built land without tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-TreeCoverbyLULC.ipynb)|
-| Air quality| GRE-2.1 | Level and share of air pollutant emissions by pollutant and sector |  | | |
+| Air quality| GRE-2.1 | Level and share of air pollutant emissions by pollutant and sector |  | |[https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb] |
 | Air quality| GRE-2.2 | # of days air pollutants are above WHO standards (NO2, SO2, CO, O3) |  | | |
 | Air quality| GRE-2.3 | % population exposed to annual average PM 2.5 concentrations above WHO standards |  | | |
 | Greenspace access | [GRE-3.1](#gre-31-open-space-for-public-use) | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-BuiltupOpenSpace.ipynb)|
