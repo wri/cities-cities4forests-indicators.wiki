@@ -92,7 +92,7 @@ We used Google Earth Engine for spatial subsetting against cities' administrativ
 | Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
 |------|------------|------------|------------|----------------|
 | Black carbon (BC) | yes | 460 | 1504 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
-| Methane (CH4) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Methane (CH<sub>4</sub>) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
 | Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
 | Carbon dioxide (CO2) | yes | 1 | 1 | definition of GWP |
 | Nitrogen oxides (NOx) | yes | 19 | -10.34 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
