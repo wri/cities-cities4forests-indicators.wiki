@@ -129,6 +129,11 @@ Percent of population exposed to annual average PM 2.5 concentrations above WHO 
 Fine particulate matter (PM<sub>2.5</sub>) consists of very small particles that are smaller than 2.5 µm in diameter. (A typical human hair has a diameter of 50-70 µm.) PM<sub>2.5</sub> are released in combustion (including fuel combustion in vehicles and power plants, as well as naturally occurring fires), degradation of vehicle tires during use, and some chemical processes that occur in the atmosphere. PM<sub>2.5</sub> is a serious health concern, because the small size allows PM<sub>2.5</sub> particles to travel deep into human lungs, enter the bloodstream, and cause direct damage to internal organs. Long-term exposure to PM<sub>2.5</sub> leads to increased incidence of heart and lung diseases, cancers, and premature death. This indicator can help decision-makers determine how many of a city's residents face long-term exposure to dangerous levels of PM<sub>2.5</sub>, and in which neighborhoods these residents live.
 
 #### Methods
+We used the [global surface PM<sub>2.5</sub> V5.GL.02 dataset](https://sites.wustl.edu/acag/datasets/surface-pm2-5/#V5.GL.02) from the Atmospheric Composition Analysis Group at Washington University (van Donkelaar et al. 2021). This dataset combines models of atmospheric mixing and chemistry with anaysis of imagery from the NASA MODIS, MISR, and SeaWIFS satellite instruments to generate estimates of PM<sub>2.5</sub> concentrations near the earth's surface. The data are provided at a spatial resolution of 0.01 degrees, or approximately 1.1 km. Our indicator is based on annual average concentrations for 2020.
+
+For population, we used [WorldPop](https://www.worldpop.org/)'s 100m-resolution population estimates for 2020. To generate its population estimates, WorldPop population uses census data and models built on analysis of satellite imagery.
+
+For each district, we used Google Earth Engine to estimate the population in areas where the average PM<sub>2.5</sub> concentration for 2020 was above the [2021 WHO standard](https://www.who.int/publications/i/item/9789240034228) of 5 µg/m<sup>3</sup> (annual average). We divided this high-exposure population by the total district population to get the portion of the population exposed to dangerous levels of PM<sub>2.5</sub>.
 
 ## GRE-3: Greenspace access
 
@@ -229,3 +234,5 @@ Carbon flux from trees as percent of all emissions/sinks
 ## References
 
 Granier, C., S. Darras, H. Denier van der Gon, J. Doubalova, N. Elguindi, B. Galle, M. Gauss, M. Guevara, J.-P. Jalkanen, J. Kuenen, C. Liousse, B. Quack, D. Simpson, K. Sindelarova [The Copernicus Atmosphere Monitoring Service global and regional emissions (April 2019 version)](https://www.doi.org/10.24380/d0bn-kx16)
+
+Aaron van Donkelaar, Melanie S. Hammer, Liam Bindle, Michael Brauer, Jeffery R. Brook, Michael J. Garay, N. Christina Hsu, Olga V. Kalashnikova, Ralph A. Kahn, Colin Lee, Robert C. Levy, Alexei Lyapustin, Andrew M. Sayer and Randall V. Martin (2021). Monthly Global Estimates of Fine Particulate Matter and Their Uncertainty Environmental Science & Technology, 2021, doi:10.1021/acs.est.1c05309.
