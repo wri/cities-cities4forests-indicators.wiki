@@ -87,18 +87,18 @@ Human activity contributes to air pollution and climate change through emission 
 #### Methods
 This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
 
-We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2015, of the the pollutant species in the table below. We also report emissions of the greenhouse gases, as total CO2e aggregated over sectors but still separately for each of the three years. We calculated CO2e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
+We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2015, of the the pollutant species in the table below. We also report emissions of the greenhouse gases, as total CO<sub>2</sub>e aggregated over sectors but still separately for each of the three years. We calculated CO<sub>2</sub>e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
 
 | Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
 |------|------------|------------|------------|----------------|
 | Black carbon (BC) | yes | 460 | 1504 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
 | Methane (CH<sub>4</sub>) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
 | Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
-| Carbon dioxide (CO2) | yes | 1 | 1 | definition of GWP |
-| Nitrogen oxides (NOx) | yes | 19 | -10.34 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
-| Sulfur dioxide (SO2) | no | NA | NA | NA |
+| Carbon dioxide (CO<sub>2</sub>) | yes | 1 | 1 | definition of GWP |
+| Nitrogen oxides (NO<sub>x</sub>) | yes | 19 | -10.34 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
+| Sulfur dioxide (SO<sub>2</sub>) | no | NA | NA | NA |
 | Organic carbon (OC) | yes | -240 | -64.86 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) |
-| Ammonia (NH3) | no | NA | NA | NA |
+| Ammonia (NH<sub>3</sub>) | no | NA | NA | NA |
 | Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | Fuglestevt values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) | 
 
 
