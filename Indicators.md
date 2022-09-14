@@ -80,14 +80,14 @@ This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees
 
 ### GRE-2.1: Air pollutant emissions
 #### Definition
-Level of air pollutant emissions by pollutant and sector
+Level of air pollutant emissions by pollutant species and economic sector
 #### Importance
 Human activity contributes to air pollution and climate change through emission of gases from fuel combustion, industrial processes, and agriculture. This indicator can help decision-makers identify the most important pollutants emitted, and the activities responsible for the emissions. Because we report this indicator for three years (2010, 2015, and 2020), decision-makers can also see emission trends.
 
 #### Methods
 This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/) (Granier et al. 2019). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
 
-We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2015, of the the pollutant species in the table below. We also report emissions of the greenhouse gases, as total CO<sub>2</sub>e aggregated over sectors but still separately for each of the three years. We calculated CO<sub>2</sub>e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
+We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We also report emissions of the greenhouse gases, as total CO<sub>2</sub>e aggregated over sectors for each of the three years. We calculated CO<sub>2</sub>e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
 
 | Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
 |------|------------|------------|------------|----------------|
@@ -122,14 +122,14 @@ We report the number of days each city was estimated in 2020 to have a near-surf
 | * For the ozone calculations, we used data for the 9-hour window 6am-3pm |
 
 
-### GRE-2.3: PM2.5 exposure 
+### GRE-2.3: Fine particulate matter exposure 
 #### Definition
-Percent of population exposed to annual average PM 2.5 concentrations above WHO standards
+Percent of population exposed to annual average Fine particulate matter (PM 2.5) concentrations above WHO standards
 #### Importance
 Fine particulate matter (PM<sub>2.5</sub>) consists of very small particles that are smaller than 2.5 µm in diameter. (A typical human hair has a diameter of 50-70 µm.) PM<sub>2.5</sub> are released in combustion (including fuel combustion in vehicles and power plants, as well as naturally occurring fires), degradation of vehicle tires during use, and some chemical processes that occur in the atmosphere. PM<sub>2.5</sub> is a serious health concern, because the small size allows PM<sub>2.5</sub> particles to travel deep into human lungs, enter the bloodstream, and cause direct damage to internal organs. Long-term exposure to PM<sub>2.5</sub> leads to increased incidence of heart and lung diseases, cancers, and premature death. This indicator can help decision-makers determine how many of a city's residents face long-term exposure to dangerous levels of PM<sub>2.5</sub>, and in which neighborhoods these residents live.
 
 #### Methods
-We used the [global surface PM<sub>2.5</sub> V5.GL.02 dataset](https://sites.wustl.edu/acag/datasets/surface-pm2-5/#V5.GL.02) from the [Atmospheric Composition Analysis Group](https://sites.wustl.edu/acag/) at Washington University (van Donkelaar et al. 2021). This dataset combines models of atmospheric mixing and chemistry with anaysis of imagery from the NASA MODIS, MISR, and SeaWIFS satellite instruments to generate estimates of PM<sub>2.5</sub> concentrations near the earth's surface. The data are provided at a spatial resolution of 0.01 degrees, or approximately 1.1 km. Our indicator is based on annual average concentrations for 2020.
+We used the [global surface PM<sub>2.5</sub> V5.GL.02 dataset](https://sites.wustl.edu/acag/datasets/surface-pm2-5/#V5.GL.02) from the [Atmospheric Composition Analysis Group](https://sites.wustl.edu/acag/) at Washington University (van Donkelaar et al. 2021). This dataset combines models of atmospheric mixing and chemistry with analysis of imagery from the NASA MODIS, MISR, and SeaWIFS satellite instruments to generate estimates of PM<sub>2.5</sub> concentrations near the earth's surface. The data are provided at a spatial resolution of 0.01 degrees, or approximately 1.1 km. Our indicator is based on annual average concentrations for 2020.
 
 For population, we used [WorldPop](https://www.worldpop.org/)'s 100m-resolution population estimates for 2020. To generate its population estimates, WorldPop population uses census data and models built on analysis of satellite imagery.
 
