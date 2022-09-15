@@ -189,32 +189,34 @@ This indicator uses data from the [NEX-GDDP climate projections](https://develop
 
 ### GRE-4.3: Land near flood plains
 #### Definition
-% built land cover within less than (10m) height above nearest drainage
+Percent of built land cover within less than (10m) height above nearest drainage
 #### Importance
 #### Methods
 
 ### GRE-4.4: Impervious surfaces
 #### Definition
-% built land cover with impervious surfaces
+Percent of built land cover with impervious surfaces
 #### Importance
 #### Methods
 
-### GRE-4.5: Vegetation cover 
+### GRE-4.5: Vegetation cover in built areas
 #### Definition
-% built land cover with vegetation cover
+Percent of built land cover with vegetation cover
 Trends (significant loss or gain) of vegetation and water cover 
 #### Importance
 #### Methods
 
-### GRE-4.6: Riparian vegetation
+### GRE-4.6: Vegetation cover in riparian zones
 #### Definition
-% riparian zone with vegetation cover
+Percent of riparian areas with vegetation or water cover
 #### Importance
+Riparian areas--the spatial interface between land and water, particularly rivers and streams--can provide natural infrastructure for flood control. The presence of vegetation cover in the riparian zone is a primary factor in determining its flood mitigation effectiveness, as vegetation will slow down water flow, increase its absorption into land and its transpiration into the air. Riparian areas are also critical habitat to support biodiversity. 
 #### Methods
+This indicator uses data on elevation and drainage channels from [Global 30m Height Above the Nearest Drainage](https://samapriya.github.io/awesome-gee-community-datasets/projects/hand/) and on the location of other waterbodies from [JRC Global Surface Water](https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_3_GlobalSurfaceWater) to estimate the location of lakes, rivers and streams. To estimate riparian zones, we buffered waterways by 144 meters ([the size of riparian areas needed to preserve bird diversity](https://doi.org/10.1016/j.jenvman.2019.109391)) and excluded the area of the water channel itself. To estimate vegetation and water cover we used Sentinel-2 imagery to calculate normalized difference vegetation index (NDVI) and normalized difference water index (NDWI) with a minimum threshold of 0.4 and 0.3 respectively. For the buffered riparian areas in each city or sub-city unit we calculated at 30 meter scale the count of all riparian area pixels and the count of riparian area pixels with vegetation or water cover. Then we calculate the percent of riparian area pixels without vegetation or water cover. 
 
 ### GRE-4.7: Vulnerable steep slopes
 #### Definition
-% steep slopes without vegetation cover
+Percent of steep hillside slopes without vegetation cover
 #### Importance
 #### Methods
 
