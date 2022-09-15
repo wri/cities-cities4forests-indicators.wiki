@@ -171,18 +171,19 @@ This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees
 
 ## GRE-4: Flooding
 
-### GRE-4.1: Flood exposure
+### GRE-4.1: Exposure to coastal and river flooding
 #### Definition
-Percent of built land exposed to coastal or riverine flooding and trend
+Percent of built land exposed to coastal or riverine flooding
 #### Importance
+Most cities are built near coasts or along rivers. These natural assets for economic development can also present a hazard when they cause flooding in built-up areas. Prevalence of these floods is increasing globally as a result of sea level rise and extreme precipitation caused by climate change. 
 #### Methods
+We use projections from [Aqueduct Floods](https://www.wri.org/applications/aqueduct/floods/) retrieved through Earth Engine to characterize the coastal and riverine flood hazards for each city in year 2050 in terms of meters of inundation depth. The scenario variables we use are a 100 year return period, the Business As Usual/Pessimistic (RCP8.5) climate scenario, high sea level rise, no subsidence, and the GFDL-ESM2M riverine projection model. We then compare locations of either projected coastal or riverine flooding to builtup areas in the city as defined by the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). For each city and city district we calculate the number of builtup pixels and the number of builtup pixels projected to experience a flood inundation depth greater than zero. Then we calculate the percent of builtup pixels with flood exposure. 
 
 ### GRE-4.2: Extreme precipitation hazard
 #### Definition
 Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend (% change between 2020 and 2050 in mm of precipitation on the most extreme day)
 #### Importance
 Understanding the hazard presented by extreme precipitation and the likely future change of that hazard can inform the importance of planning for extreme precipitation events and investing in infrastructure--like trees and other vegetation--that can help mitigate their impacts.
-
 #### Methods
 This indicator uses data from the [NEX-GDDP climate projections](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP) retrieved from Earth Engine, a given location, and two selected years to calculate the expected millimeters of precipitation expected on the day with the largest amount of precipitation for each year and the percentage change between years. Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods).
 
