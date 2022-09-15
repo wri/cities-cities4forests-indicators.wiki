@@ -82,24 +82,12 @@ This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees
 #### Definition
 Level of air pollutant emissions by pollutant species and economic sector
 #### Importance
-Human activity contributes to air pollution and climate change through emission of gases from fuel combustion, industrial processes, and agriculture. This indicator can help decision-makers identify the most important pollutants emitted, and the activities responsible for the emissions. Because we report this indicator for three years (2010, 2015, and 2020), decision-makers can also see emission trends.
+Human activity contributes to air pollution and climate change through emission of gases from fuel combustion, industrial processes, and agriculture. This indicator can help decision-makers and stakeholders identify the most important pollutants emitted locally, the activities responsible for the emissions, and, with multiple years of data, emissions trends. 
 
 #### Methods
 This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/) (Granier et al. 2019). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
 
-We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We also report emissions of the greenhouse gases, as total CO<sub>2</sub>e aggregated over sectors for each of the three years. We calculated CO<sub>2</sub>e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
-
-| Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
-|------|------------|------------|------------|----------------|
-| Black carbon (BC) | yes | 460 | 1504 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) Table 8.A.6 |
-| Methane (CH<sub>4</sub>) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.1 |
-| Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.4 |
-| Carbon dioxide (CO<sub>2</sub>) | yes | 1 | 1 | definition of GWP |
-| Nitrogen oxides (NO<sub>x</sub>) | yes | 19 | -10.34 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.3 |
-| Sulfur dioxide (SO<sub>2</sub>) | no | NA | NA | NA |
-| Organic carbon (OC) | yes | -240 | -64.86 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.6 |
-| Ammonia (NH<sub>3</sub>) | no | NA | NA | NA |
-| Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.5 | 
+We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We report all emissions as tonnes/year.
 
 ### GRE-2.2: High pollution days
 #### Definition
@@ -228,7 +216,24 @@ To estimate slopes we apply the [Earth Engine slope algorithm](https://developer
 #### Definition
 Level and share of GHG emissions by pollutant and sector
 #### Importance
+Human activity contributes to air pollution and climate change through emission of gases from fuel combustion, industrial processes, and agriculture. This indicator can help decision-makers and stakeholders identify the most important pollutants emitted locally, the activities responsible for the emissions, and, with multiple years of data, emissions trends. 
 #### Methods
+Similar to GRE-2.1: Air pollutant emissions, this indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/) (Granier et al. 2019). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
+
+We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We also report emissions of the greenhouse gases, as total CO<sub>2</sub>e aggregated over sectors for each of the three years. We calculated CO<sub>2</sub>e based on 20-year and 100-year global warming potentials, as listed in the table. We report all emissions as tonnes/year.
+
+| Pollutant species | Included as GHG | GWP (20-year) | GWP (100-year)| GWP source |
+|------|------------|------------|------------|----------------|
+| Black carbon (BC) | yes | 460 | 1504 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf) Table 8.A.6 |
+| Methane (CH<sub>4</sub>) | yes | 84 | 28 | [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.1 |
+| Carbon monoxide (CO) | yes | 7.65 | 2.49 | midpoints of global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.4 |
+| Carbon dioxide (CO<sub>2</sub>) | yes | 1 | 1 | definition of GWP |
+| Nitrogen oxides (NO<sub>x</sub>) | yes | 19 | -10.34 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.3 |
+| Sulfur dioxide (SO<sub>2</sub>) | no | NA | NA | NA |
+| Organic carbon (OC) | yes | -240 | -64.86 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.6 |
+| Ammonia (NH<sub>3</sub>) | no | NA | NA | NA |
+| Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.5 | 
+
 
 ### GRE-5.2: Climate change impact of trees
 #### Definition
