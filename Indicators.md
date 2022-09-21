@@ -16,21 +16,21 @@ This project is focused on developing baseline indicators and related maps for s
 | Heat | [GRE-1.2](#gre-12-land-surface-temperature) | % built land with high (3C+ above built mean) land surface temperature during hot season |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-LSTbyLULC.ipynb)|
 | Heat | [GRE-1.3](#gre-13-surface-reflectivity) | % built land with low (below 0.2 albedo) surface reflectivity |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-AlbedobyLULC.ipynb)|
 | Heat | [GRE-1.4](#gre-14-tree-cover) | % built land without tree cover | SDG 15.1.1, SICB-11 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-TreeCoverbyLULC.ipynb)|
-| Air quality| GRE-2.1 | Level and change in air pollutant emissions by pollutant and sector | SDG 3.9.1 | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb) |
-| Air quality| GRE-2.2 | # of days air pollutants are above WHO standards | SDG 3.9.1 | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-2-exceedance-days-air-pollution.ipynb) |
-| Air quality| GRE-2.3 | % population exposed to annual average PM 2.5 concentrations above WHO standards | SDG 3.9.1 | | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-3-population-exposure-pm25.ipynb)|
+| Air quality| [GRE-2.1](#gre-21-air-pollutant-emissions) | Level and change in air pollutant emissions by pollutant and sector | SDG 3.9.1 | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb) |
+| Air quality| [GRE-2.2](#gre-22-high-pollution-days) | # of days air pollutants are above WHO standards | SDG 3.9.1 | |[link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-2-exceedance-days-air-pollution.ipynb) |
+| Air quality| [GRE-2.3](#gre-23-fine-particulate-matter-exposure) | % population exposed to annual average PM 2.5 concentrations above WHO standards | SDG 3.9.1 | | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-3-population-exposure-pm25.ipynb)|
 | Greenspace access | [GRE-3.1](#gre-31-open-space-for-public-use) | % built-up area that is open space for public use | SDG 11.7.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-BuiltupOpenSpace.ipynb)|
 | Greenspace access | [GRE-3.2](#gre-32-access-to-public-open-space) | % population with access to public open space within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
 | Greenspace access | [GRE-3.3](#gre-33-access-to-tree-cover) | % population with threshold level (10%+) of tree cover within walking distance (400m) |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-PopwOpenSpace%2BTreeCover.ipynb)|
-| Flooding | GRE-4.1 | % built land cover exposed to coastal or riverine flooding and trend |  |  | |
+| Flooding | [GRE-4.1](#gre-41-exposure-to-coastal-and-river-flooding) | % built land cover exposed to coastal or riverine flooding and trend |  |  | |
 | Flooding | [GRE-4.2](#gre-42-extreme-precipitation-hazard) | Expected extreme precipitation event hazard (expected maximum mm precipitation in one day in 2050) and trend |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-precip_hazard.ipynb)|
-| Flooding | GRE-4.3 | % built land cover within less than 10m height above nearest drainage |  |  | |
-| Flooding | GRE-4.4 | % built land cover with impervious surfaces |  |  | |
+| Flooding | [GRE-4.3](#gre-43-land-near-natural-drainage) | % built land cover within less than 10m height above nearest drainage |  |  | |
+| Flooding | [GRE-4.4](#gre-44-impervious-surfaces) | % built land cover with impervious surfaces |  |  | |
 | Flooding | [GRE-4.5](#gre-45-vegetation-and-water-cover) | Trends (significant loss or gain) of vegetation and water cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/prototypes/Greenspace-NDVI-NDWI_trends.ipynb)|
-| Flooding | GRE-4.6 | % riparian zone with vegetation cover |  |  | |
-| Flooding | GRE-4.7 | % steep slopes without vegetation cover |  |  | |
-| Climate mitigation | GRE-5.1 | Level and share of GHG emissions by pollutant and sector |  | | |
-| Climate mitigation | GRE-5.2 | Carbon flux from trees as percent of all emissions/sinks |  | | |
+| Flooding | [GRE-4.6](#gre-46-vegetation-cover-in-riparian-zones) | % riparian zone with vegetation cover |  |  | |
+| Flooding | [GRE-4.7](#gre-47-vulnerable-steep-slopes) | % steep slopes without vegetation cover |  |  | |
+| Climate mitigation | [GRE-5.1](#gre-51-greenhouse-gas-emissions) | Level and share of GHG emissions by pollutant and sector |  | | |
+| Climate mitigation | [GRE-5.2](#gre-52-climate-change-impact-of-trees) | Carbon flux from trees as percent of all emissions/sinks |  | | |
 
 # Indicator definition, importance and methods 
 
@@ -175,7 +175,7 @@ Understanding the hazard presented by extreme precipitation and the likely futur
 #### Methods
 This indicator uses data from the [NEX-GDDP climate projections](https://developers.google.com/earth-engine/datasets/catalog/NASA_NEX-GDDP) retrieved from Earth Engine, a given location, and two selected years to calculate the expected millimeters of precipitation expected on the day with the largest amount of precipitation for each year and the percentage change between years. Methods are further documented in the [Data Portal hazards repo](https://github.com/wri/cities-dataportal-hazards/wiki/1.-Data-methods).
 
-### GRE-4.3: Land near flood plains
+### GRE-4.3: Land near natural drainage
 #### Definition
 Percent of built land cover within 1 meter height above nearest drainage
 #### Importance
