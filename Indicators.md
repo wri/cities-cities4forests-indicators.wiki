@@ -165,7 +165,7 @@ Percent of built land exposed to coastal or riverine flooding
 #### Importance
 Most cities are built near coasts or along rivers. These natural assets for economic development can also present a hazard when they cause flooding in built-up areas. Prevalence of these floods is increasing globally as a result of sea level rise and extreme precipitation caused by climate change. 
 #### Methods
-We use projections from [Aqueduct Floods](https://www.wri.org/applications/aqueduct/floods/) retrieved through Earth Engine to characterize the coastal and riverine flood hazards for each city in year 2050 in terms of meters of inundation depth. The scenario variables we use are a 100 year return period, the Business As Usual/Pessimistic (RCP8.5) climate scenario, high sea level rise, no subsidence, and the GFDL-ESM2M riverine projection model. We then compare locations of either projected coastal or riverine flooding to builtup areas in the city as defined by the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). For each city and city district we calculate the number of builtup pixels and the number of builtup pixels projected to experience a flood inundation depth greater than zero. Then we calculate the percent of builtup pixels with flood exposure. 
+We use projections from [Aqueduct Floods](https://www.wri.org/applications/aqueduct/floods/) retrieved through Earth Engine to characterize the coastal and riverine flood hazards for each city in year 2050 in terms of meters of inundation depth. The scenario variables we use are a 100 year return period, the Business As Usual/Pessimistic (RCP8.5) climate scenario, high sea level rise, no subsidence, and the GFDL-ESM2M riverine projection model. We then compare locations of either projected coastal or riverine flooding to built-up areas in the city as defined by the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). For each city and city district we calculate the number of built-up pixels and the number of built-up pixels projected to experience a flood inundation depth greater than zero. Then we calculate the percent of built-up pixels with flood exposure. 
 
 ### GRE-4.2: Extreme precipitation hazard
 #### Definition
@@ -177,30 +177,35 @@ This indicator uses data from the [NEX-GDDP climate projections](https://develop
 
 ### GRE-4.3: Land near flood plains
 #### Definition
-Percent of built land cover within less than (10m) height above nearest drainage
+Percent of built land cover within 1 meter height above nearest drainage
 #### Importance
+Land near natural drainage (e.g., streams, rivers) is at risk for pluvial or flash flooding hazards. Development closer in elevation to natural drainage, especially near drainage for large land areas, is at greater risk. Risk for these type of floods can be difficult to predict, and beyond height above drainage, other factors--such as amount of precipitation, soil type, distance from natural drainage and the presence and efficacy of built drainage systems--are also important influences. 
 #### Methods
+This indicator uses data on height above drainage channels from [Global 30m Height Above the Nearest Drainage](https://samapriya.github.io/awesome-gee-community-datasets/projects/hand/) to estimate the land area 1 meter or less above nearest drainage, for drains with a flow accumulation area of at least 1 KM2. We then compare these areas to built-up areas in the city as defined by the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). For each city and city district we calculate at 10 meter scale the number of built-up pixels and the number of built-up pixels within 1 meter of nearest drainage. Then we calculate the percent of built-up pixels that are 1 meter or less above nearest drainage. 
 
 ### GRE-4.4: Impervious surfaces
 #### Definition
-Percent of built land cover with impervious surfaces
+Percent of built land that has impervious surface
 #### Importance
+Impervious surfaces (in urban areas, typically buildings, roads and other pavement) prevent water from soaking into the ground on-site and contribute to decreased overall water infiltration and increased runoff and can increase the prevalence of localized flooding. Building cities to minimize use of impervious surfaces (with alternative construction materials or intentional greening) allows for greater natural water infiltration and can enable cities to "sponge" up excess water, decrease flooding and protect groundwater resources.  
 #### Methods
+We obtain the estimated extent of impervious areas in 2018 from [Tsinghua Annual maps of global artificial impervious area](https://developers.google.com/earth-engine/datasets/catalog/Tsinghua_FROM-GLC_GAIA_v10). This 30-meter resolution dataset defines a pixel with at least 50% impervious surface as impervious. We then compare these areas to built-up areas (human settlement areas) in the city as defined by the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). For each city and city district, we calculate at 10 meter scale the number of built-up pixels and the number of impervious built-up pixels. Then we calculate the percent of built-up pixels that are impervious. 
 
 ### GRE-4.5: Vegetation cover in built areas
 #### Definition
-Percent of built land cover with vegetation cover
-Trends (significant loss or gain) of vegetation and water cover 
+Percent of built land cover without vegetation cover
 #### Importance
+Vegetation cover provides many benefits in urban areas. Importantly for flood mitigation, greater vegetation cover can increase water infiltration into the ground, reducing water stagnation and runoff on the surface. Absence of vegetation cover can increase the prevalence of localized flooding. 
 #### Methods
+To estimate vegetation cover we used an annual greenest pixel mosaic of [Sentinel-2 imagery](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2) to calculate normalized difference vegetation index (NDVI) with a minimum threshold of 0.4. We then compare these areas to built-up areas in the city as defined by the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100). For each city and city district, we calculate at 10 meter scale the number of built-up pixels and the number of vegetated built-up pixels. Then we calculate the percent of built-up pixels that are vegetated. 
 
 ### GRE-4.6: Vegetation cover in riparian zones
 #### Definition
-Percent of riparian areas with vegetation or water cover
+Percent of riparian areas without vegetation or water cover
 #### Importance
 Riparian areas--the spatial interface between land and water, particularly rivers and streams--can provide natural infrastructure for flood control. The presence of vegetation cover in the riparian zone is a primary factor in determining its flood mitigation effectiveness, as vegetation will slow down water flow, increase its absorption into land and its transpiration into the air. Riparian areas are also critical habitat to support biodiversity. 
 #### Methods
-This indicator uses data on elevation and drainage channels from [Global 30m Height Above the Nearest Drainage](https://samapriya.github.io/awesome-gee-community-datasets/projects/hand/) and on the location of other waterbodies from [JRC Global Surface Water](https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_3_GlobalSurfaceWater) to estimate the location of lakes, rivers and streams. To estimate riparian zones, we buffered these waterways by 144 meters ([the size of riparian areas needed to preserve bird diversity](https://doi.org/10.1016/j.jenvman.2019.109391)) and excluded the area of the water channel itself. To estimate vegetation and water cover we used [Sentinel-2 imagery](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2) to calculate normalized difference vegetation index (NDVI) and normalized difference water index (NDWI) with a minimum threshold of 0.4 and 0.3 respectively. For the buffered riparian areas in each city or sub-city unit we calculated at 30 meter scale the count of all riparian area pixels and the count of riparian area pixels with vegetation or water cover. Then we calculated the percent of riparian area pixels without vegetation or water cover. 
+This indicator uses data on elevation and drainage channels from [Global 30m Height Above the Nearest Drainage](https://samapriya.github.io/awesome-gee-community-datasets/projects/hand/) and on the location of other waterbodies from [JRC Global Surface Water](https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_3_GlobalSurfaceWater) to estimate the location of lakes, rivers and streams. To estimate riparian zones, we buffered these waterways by 144 meters ([the size of riparian areas needed to preserve bird diversity](https://doi.org/10.1016/j.jenvman.2019.109391)) and excluded the area of the water channel itself. To estimate vegetation and water cover we used an annual greenest pixel mosaic of [Sentinel-2 imagery](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2) to calculate normalized difference vegetation index (NDVI) and normalized difference water index (NDWI) with a minimum threshold of 0.4 and 0.3 respectively. For the buffered riparian areas in each city or sub-city unit we calculated at 30 meter scale the count of all riparian area pixels and the count of riparian area pixels with vegetation or water cover. Then we calculated the percent of riparian area pixels without vegetation or water cover. 
 
 ### GRE-4.7: Vulnerable steep slopes
 #### Definition
