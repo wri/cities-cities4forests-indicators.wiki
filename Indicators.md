@@ -55,7 +55,8 @@ Land surface temperature is closely correlated with near surface air temperature
 
 #### Methods
 This indicator uses land surface temperature (LST) for each pixel in the area of interest calculated using the methods from [Ermida et al. 2020](https://doi.org/10.3390/rs12091471) and Landsat imagery as retrieved from Earth Engine. Mean LST is calculated from a mosaic of cloud masked Landsat images from years 2013-2022 selected from the month of the year that had the hottest day during this period as determined from [ERA5 DAILY](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_DAILY). Average and pixelwise LST is then retrieved for built land cover areas using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, areas that are 3 degrees Celsius or more above the area average are masked to calculate the percent of built area with high land surface temperature.  
-There are limitations to these methods and the resulting indicator. These calculations are based fully on remotely sensed data, which may not full capture the reality on the ground. Notably, land surface temperature is not a direct measure of how people in cities experience heat, which is more closely related to near-surface air temperature and heat indices. Additionally this indicator uses measurements from the times of day at which Landsat retrieves images, usually within a few hours of mid-day locally. As a result, this indicator doesn't measure heat in the evening or nighttime, which is important for understanding local heat impacts. Finally, as this indicator uses a image mosaic to remove cloud cover and provide an average for the hot season in the location, it does not reflect any one year, day or a heat event. 
+
+There are limitations to these methods and uncertainty regarding the resulting indicator values. These calculations are based fully on remotely sensed data, which may not full capture the reality on the ground. Notably, land surface temperature is not a direct measure of how people in cities experience heat, which is more closely related to near-surface air temperature and heat indices. Additionally this indicator uses measurements from the times of day at which Landsat retrieves images, usually within a few hours of mid-day locally. As a result, this indicator doesn't measure heat in the evening or nighttime, which is important for understanding local heat impacts. Finally, as this indicator uses a image mosaic to remove cloud cover and provide an average for the hot season in the location, it does not reflect any one year, day or a heat event. 
 
 ### GRE-1.3: Surface reflectivity 
 #### Definition
@@ -66,7 +67,8 @@ This indicator can identify areas of the city with a high share of surfaces that
 
 #### Methods
 This indicator uses pixelwise albedo values derived from [Sentinel-1](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR) as retrieved from Earth Engine using the algorithms defined in [Bonafoni & Sekertekin 2020](https://doi.org/10.1109/LGRS.2020.2967085). Annual mean albedo is calculated from cloud-free pixels from 2021. Values for built land cover areas only are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, pixels with albedo values below 0.2 are masked to calculate the percent of built area with low surface reflectivity. 
-There are limitations to these methods and the resulting indicator. These calculations are based fully on remotely sensed data, which is subject to atmospheric interfere and other challenges in data collection and may not full capture the reality on the ground. As this indicator uses a image mosaic to remove cloud cover and provide an annual average, it does not reflect the situation in any one point in time.  
+
+There are limitations to these methods and uncertainty regarding the resulting indicator values. These calculations are based fully on remotely sensed data, which is subject to atmospheric interfere and other challenges in data collection and may not full capture the reality on the ground. As this indicator uses a image mosaic to remove cloud cover and provide an annual average, it does not reflect the situation in any one point in time.  
 
 ### GRE-1.4: Tree cover
 #### Definition
@@ -77,6 +79,7 @@ This indicator can identify areas of a city without significant tree cover and t
 
 #### Methods
 This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees in Mosaic Landscapes dataset](https://resourcewatch.org/data/explore/Trees-in-Mosaic-Landscapes) as retrieved from Earth Engine. Tree cover for each pixel of built land is derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask of non-zero tree cover pixels. The number of built pixels with tree cover and all built pixels are counted and divided to calculate percent of built land with tree cover. This value for percent tree cover is then inverted to derive a value for percent of built-up land without tree cover. 
+
 There are limitations to these methods and uncertainty regarding the resulting indicator values. Limitations and uncertainty related to the tree cover dataset is described in the [methods paper for Trees in Mosaic Landscapes](https://doi.org/10.21203/rs.3.rs-2109093/v1). 
 
 ## GRE-2: Health - air quality
@@ -91,6 +94,8 @@ Human activity contributes to air pollution and climate change through emission 
 This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](https://permalink.aeris-data.fr/CAMS-GLOB-ANT) of the [Copernicus Atmosphere Monitoring Service (CAMS)](https://atmosphere.copernicus.eu/) and [ECCAD](https://eccad.aeris-data.fr/) (Granier et al. 2019). The dataset provides estimates of emissions from 12 sectors of human activity, on a 0.1-degree (approx. 11 km) spatial resolution. The estimates are based on simulations and historical data. The included sectors are: agriculture (livestock); agriculture (soils); agriculture (waste burning); power generation; fugitive emissions; industry; combustion in residential, commercial, and other settings; ships; solvents; solid waste and wastewater; off-road transportation; and on-road transportation.
 
 We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We report all emissions as tonnes/year.
+
+There are limitations to these methods and uncertainty regarding the resulting indicator values. The CAMS dataset is modeled data based on an ensemble of multiple emissions models and is subject to the limitation of those models. Description of the methods used to develop the CAMS emissions dataset is described [here](https://atmosphere.copernicus.eu/sites/default/files/2019-06/cams_emissions_general_document_apr2019_v7.pdf). 
 
 ### GRE-2.2: High pollution days
 #### Definition
