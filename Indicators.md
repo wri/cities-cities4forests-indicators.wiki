@@ -148,6 +148,8 @@ Availability and area of public open space, such as parks, is a key indicator to
 #### Methods
 This indicator uses polygon data on categories of open space as retrieved from OpenStreetMap in August 2022. The OpenStreetMap tags used to retrieve these areas are 'park', 'nature_reserve', 'common', 'playground', 'pitch', and 'track' in the 'leisure' category and 'protected_area' and 'national_park' in the 'boundary' category. Status as open space or non-open space for each pixel of built land are derived using the built-up class from [ESA WorldCover](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100) as a mask. Finally, the count of masked pixels of open space is use to calculate the percent of built area that is open space.
 
+There are limitations to these methods and uncertainty regarding the resulting indicator values. Importantly, OpenStreetMap (OSM) is a crowd-sourced dataset with a diverse user community and its completeness, accuracy and standards of use vary considerably. Some regions lack data on all of their open spaces in OSM. Additionally, use of OSM taxonomic system of tags to categorize features is used differently by different local contributing communities. In selecting the tags used in our methods we considered the most commonly used tags to designate open spaces available for public use (parks, athletic fields, etc.), while attempting to exclude tags used primarily for private, limited access or indeterminate open spaces. However, as the OSM tagging system is not designed to make this distinction, this may result in the exclusion of data on some open spaces that are available for public use as well as inclusion of some non-public open spaces for some cities. Finally, OSM is being constantly edited, potentially improving the relevant data for these cities, so our download of data from one point in time may quickly become outdated. 
+
 ### GRE-3.2: Access to public open space
 #### Definition
 Percent of population with access to public open space within walking distance (400m)
@@ -158,6 +160,8 @@ Availability of open space in a city is also a function of its ease of access an
 #### Methods
 This indicator makes use of gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as accessed on Earth Engine. The open space polygons retrieved from OpenStreetMap are buffered by 400 meters to derive recreation catchment areas. The population within those recreation catchment areas is calculated and then converted to percent by dividing that value by the total population of the area of interest. 
 
+There are limitations to these methods and uncertainty regarding the resulting indicator values. The limitations of OpenStreetMap data previously described are also relevant to this indicator. Additionally, our approach for calculating access to open space relies on Euclidean distance for simplicity. However, this straight line measurement is not an accurate characterization of how people travel within cities as it doesn't account for the orientation of streets or barriers to pedestrian travel. Because of this reality on the ground, in most cases real pedestrian travel of 400 meters will enable access to a smaller area than our methods present. 
+
 ### GRE-3.3: Access to tree cover 
 #### Definition
 Percent of population with threshold level (10%+) of tree cover within walking distance (400m)
@@ -167,6 +171,8 @@ Access to tree cover is also an important indicator of quality greenspace, wheth
 
 #### Methods
 This indicator uses 10-meter resolution tree cover data for 2020 from the [Trees in Mosaic Landscapes dataset](https://resourcewatch.org/data/explore/Trees-in-Mosaic-Landscapes) and gridded population at 100-meter resolution from [the WorldPop project](https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop_age_sex_cons_unadj) as retrieved from Earth Engine. A neighborhood reduction method using a circular kernel of 400 meters is applied to the tree cover layer to determine the percentage tree cover within 400 meters of each pixel in the area of interest. This results is then used to mask the population layer to only include pixels with at least 10% tree cover within 400 meters. The population of this masked population layer is then calculated and then converted to percent by dividing that value by the total population of the area of interest. 
+
+There are limitations to these methods and uncertainty regarding the resulting indicator values. The limitations previously described related to the use of Euclidean distance and the Trees in Mosaic Landscapes dataset are also relevant to this indicator. 
 
 ## GRE-4: Flooding
 
