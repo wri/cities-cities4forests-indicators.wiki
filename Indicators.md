@@ -29,7 +29,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Flooding | [GRE-4.5](#gre-45-vegetation-and-water-cover) | % built land cover without vegetation cover | SDG 6.6.1 | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-4-5-BuiltupVegetation.ipynb) |
 | Flooding | [GRE-4.6](#gre-46-vegetation-cover-in-riparian-zones) | % riparian zone with vegetation cover |  | Draft  | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-4-6-RiparianVegetation.ipynb) |
 | Flooding | [GRE-4.7](#gre-47-vulnerable-steep-slopes) | % steep slopes without vegetation cover |  | Draft  | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-4-7-SlopeswoVegetation.ipynb) |
-| Climate mitigation | [GRE-5.1](#gre-51-greenhouse-gas-emissions) | Level and share of GHG emissions by pollutant and sector |  | Draft  | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/main/scripts/compute-indicator-GRE-2-1-pollutant-emissions.ipynb) |
+| Climate mitigation | [GRE-5.1](#gre-51-greenhouse-gas-emissions) | Level and share of GHG emissions by pollutant and sector |  | Draft  | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/air-quality/scripts/compute_GRE-5-1.ipynb) |
 | Climate mitigation | [GRE-5.2](#gre-52-climate-change-impact-of-trees) | Carbon flux from trees as percent of all emissions/sinks |  | | |
 
 # Indicator definition, importance and methods 
