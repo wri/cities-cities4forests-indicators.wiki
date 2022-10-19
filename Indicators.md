@@ -134,6 +134,8 @@ For each district, we used Google Earth Engine to estimate the population in are
 
 We also report each district's 2020 average PM<sub>2.5</sub> concentration as a percentage of the WHO standard. (The average is the annual average, averaged spatially over the area of the district.) For example, an average concentration of 15 µg/m<sup>3</sup> would be reported as 300% of the WHO standard.
 
+There are limitations to these methods and uncertainty regarding the resulting indicator values. The PM<sub>2.5</sub> dataset has uncertainty related to the limitations of atmospheric modeling methods used. 
+
 ## GRE-3: Greenspace access
 
 ### GRE-3.1: Open space for public use
