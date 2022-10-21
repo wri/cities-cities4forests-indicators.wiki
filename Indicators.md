@@ -30,7 +30,7 @@ This project is focused on developing baseline indicators and related maps for s
 | Flooding | [GRE-4.6](#gre-46-vegetation-cover-in-riparian-zones) | % riparian zone with vegetation cover |  | Production | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-4-6-RiparianVegetation.ipynb) |
 | Flooding | [GRE-4.7](#gre-47-vulnerable-steep-slopes) | % steep slopes without vegetation cover |  | Production | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-4-7-SlopeswoVegetation.ipynb) |
 | Climate mitigation | [GRE-5.1](#gre-51-greenhouse-gas-emissions) | Level and share of GHG emissions by pollutant and sector |  | Draft | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/air-quality/scripts/compute_GRE-5-1.ipynb) |
-| Climate mitigation | [GRE-5.2](#gre-52-climate-change-impact-of-trees) | Carbon flux from trees as percent of all emissions/sinks |  | Production | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-5-2-CarbonFluxfromTrees.ipynb)|
+| Climate mitigation | [GRE-5.2](#gre-52-climate-change-impact-of-trees) | Average carbon flux from trees per hectare of city area |  | Production | [link to notebook](https://github.com/wri/cities-cities4forests-indicators/blob/dev-eric/scripts/compute-indicator-GRE-5-2-CarbonFluxfromTrees.ipynb)|
 
 # Indicator definition, importance and methods 
 
