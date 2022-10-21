@@ -274,10 +274,13 @@ There are limitations to these methods and uncertainty regarding the resulting i
 
 ### GRE-5.2: Climate change impact of trees
 #### Definition
-Carbon flux from trees as percent of all emissions/sinks
+Average annual carbon flux from trees (2001-2021) per hectare of city area (Mg CO2e/ha)
 #### Importance
+Trees are critical contributors to a balanced climate system. Healthy, growing trees remove carbon from the atmosphere and sequester it, while trees that are cut or die emit carbon. Cities can work to keep forests and tree healthy and invest in expanding tree cover locally, regionally and globally to increase carbon removals and reduce their contributions to climate change. 
 #### Methods
+This indicator is calculated from version: 1.2.2 of the Net Carbon Flux from Forests dataset per [Harris et al. 2021](https://doi.org/10.1038/s41558-020-00976-6) as accessed on [Google Earth Engine](https://code.earthengine.google.com/?asset=projects/wri-datalab/gfw-data-lake/net-flux-forest-extent-per-ha-v1-2-2-2001-2021/net-flux-global-forest-extent-per-ha-2001-2021). This 30-meter resolution data layer provides an estimate of total carbon flux from trees from the years 2001 through 2021 inclusive in units of Mg CO2e/hectare. To calculate the mean annual carbon flux for each area of interest, we first unmask the dataset so pixels where the dataset shows no carbon flux are given a value of zero and included in subsequent calculations, apply a mean reducer to the area, and divide the resulting value by 21 to annualize the 21 year dataset. The resulting value estimates the average carbon emissions or removals per hectare from the area of interest during each year in the 21 year period. Negative numbers represent greenhouse gas removals and positive values indicate emissions. 
 
+There are limitations to these methods and uncertainty regarding the resulting indicator values. The carbon flux model used for the calculations was designed for forests and is based on tree cover as detected by Landsat; it does not pick up or measure carbon flux from sparse tree cover. At 30-meter resolution, Landsat and products developed from it do not pick up isolated trees. Additionally, the model is limited to pixels with tree canopy density >30% and trees of >5 meter height in 2000 or subsequent tree cover gain, so low density or short tree cover is not included. 
 
 --------
 ## References
