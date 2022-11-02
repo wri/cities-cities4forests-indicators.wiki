@@ -95,7 +95,7 @@ This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](htt
 
 We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We report all emissions as tonnes/year.
 
-There are limitations to these methods and uncertainty regarding the resulting indicator values. The CAMS dataset is modeled data based on an ensemble of multiple emissions models and is subject to the limitation of those models. Description of the methods used to develop the CAMS emissions dataset is described [here](https://atmosphere.copernicus.eu/sites/default/files/2019-06/cams_emissions_general_document_apr2019_v7.pdf). 
+There are limitations to these methods and uncertainty regarding the resulting indicator values. Importantly, the emissions data used for this indicator only account for direct emission from activities within the boundaries of the city (Scope 1). This data does not account for emissions associated with electricity used in the city but generated elsewhere (Scope 2) or emissions produced elsewhere associated with products or services consumed in the city (Scope 3). The CAMS dataset is modeled data based on an ensemble of multiple emissions models and is subject to the limitation of those models. Description of the methods used to develop the CAMS emissions dataset is described [here](https://atmosphere.copernicus.eu/sites/default/files/2019-06/cams_emissions_general_document_apr2019_v7.pdf). 
 
 ### GRE-2.2: High pollution days
 #### Definition
@@ -270,7 +270,7 @@ We used Google Earth Engine for spatial subsetting against cities' administrativ
 | Ammonia (NH<sub>3</sub>) | no | NA | NA | NA |
 | Non-methane volatile organic compounds (NMVOC) | yes | 14 | 4.23 | global values reported in [IPCC AR5](https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf)  Table 8.A.5 | 
 
-There are limitations to these methods and uncertainty regarding the resulting indicator values. The CAMS dataset is modeled data based on an ensemble of multiple emissions models and is subject to the limitation of those models. Description of the methods used to develop the CAMS emissions dataset is described [here](https://atmosphere.copernicus.eu/sites/default/files/2019-06/cams_emissions_general_document_apr2019_v7.pdf). 
+There are limitations to these methods and uncertainty regarding the resulting indicator values. Importantly, the emissions data used for this indicator only account for direct emission from activities within the boundaries of the city (Scope 1). This data does not account for emissions associated with electricity used in the city but generated elsewhere (Scope 2) or emissions produced elsewhere associated with products or services consumed in the city (Scope 3). The CAMS dataset is modeled data based on an ensemble of multiple emissions models and is subject to the limitation of those models. Description of the methods used to develop the CAMS emissions dataset is described [here](https://atmosphere.copernicus.eu/sites/default/files/2019-06/cams_emissions_general_document_apr2019_v7.pdf). 
 
 ### GRE-5.2: Climate change impact of trees
 #### Definition
