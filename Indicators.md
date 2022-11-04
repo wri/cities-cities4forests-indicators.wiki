@@ -95,6 +95,8 @@ This indicator is based on the [CAMS Global Anthropogenic Emissions dataset](htt
 
 We used Google Earth Engine for spatial subsetting against cities' administrative boundaries. We report annual, sector-disaggregated emissions for the years 2010, 2015, and 2020, of the each pollutant species. We report all emissions as tonnes/year.
 
+We also provide summaries of total emissions for 2000 and 2015. In order to combine emissions, we convert tonnes to USD based on social costs per tonne as estimated by [Shindell 2015](https://link.springer.com/article/10.1007/s10584-015-1343-0) for all pollutant species except non-methane volatile organic compounds, or NMVOC. For the social cost of NMVOC, we used the median value for NMVOC emitted below 100m in [van der Kamp 2017](https://publikationen.bibliothek.kit.edu/1000072046). Van de Kamp's estimates are in 2015 euros, which we converted to 2015 USD at 1 EUR = 1.11 USD.
+
 There are limitations to these methods and uncertainty regarding the resulting indicator values. Importantly, the emissions data used for this indicator only account for direct emission from activities within the boundaries of the city (Scope 1). This data does not account for emissions associated with electricity used in the city but generated elsewhere (Scope 2) or emissions produced elsewhere associated with products or services consumed in the city (Scope 3). The CAMS dataset is modeled data based on an ensemble of multiple emissions models and is subject to the limitation of those models. Description of the methods used to develop the CAMS emissions dataset is described [here](https://atmosphere.copernicus.eu/sites/default/files/2019-06/cams_emissions_general_document_apr2019_v7.pdf). 
 
 ### GRE-2.2: High pollution days
@@ -288,3 +290,7 @@ There are limitations to these methods and uncertainty regarding the resulting i
 Granier, C., S. Darras, H. Denier van der Gon, J. Doubalova, N. Elguindi, B. Galle, M. Gauss, M. Guevara, J.-P. Jalkanen, J. Kuenen, C. Liousse, B. Quack, D. Simpson, K. Sindelarova [The Copernicus Atmosphere Monitoring Service global and regional emissions (April 2019 version)](https://www.doi.org/10.24380/d0bn-kx16)
 
 Aaron van Donkelaar, Melanie S. Hammer, Liam Bindle, Michael Brauer, Jeffery R. Brook, Michael J. Garay, N. Christina Hsu, Olga V. Kalashnikova, Ralph A. Kahn, Colin Lee, Robert C. Levy, Alexei Lyapustin, Andrew M. Sayer and Randall V. Martin (2021). Monthly Global Estimates of Fine Particulate Matter and Their Uncertainty Environmental Science & Technology, 2021, doi:10.1021/acs.est.1c05309.
+
+Shindell, D.T. The social cost of atmospheric release. Climatic Change 130, 313–326 (2015). https://doi.org/10.1007/s10584-015-1343-0
+
+van der Kamp, J. Social cost-benefit analysis of air pollution control measures. (2017) Karlsruhe Germany: KIT Scientific Publishing. doi:10.5445/KSP/1000072046
