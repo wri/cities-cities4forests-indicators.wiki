@@ -123,7 +123,7 @@ There are limitations to these methods and uncertainty regarding the resulting i
 
 ### GRE-2.3: Fine particulate matter exposure 
 #### Definition
-Percent of population exposed to annual average Fine particulate matter (PM 2.5) concentrations above WHO standards
+Annual average fine particulate matter (PM 2.5) concentration as percent of WHO standard
 #### Importance
 Fine particulate matter (PM<sub>2.5</sub>) consists of very small particles that are smaller than 2.5 µm in diameter. (A typical human hair has a diameter of 50-70 µm.) PM<sub>2.5</sub> are released in combustion (including fuel combustion in vehicles and power plants, as well as naturally occurring fires), degradation of vehicle tires during use, and some chemical processes that occur in the atmosphere. PM<sub>2.5</sub> is a serious health concern, because the small size allows PM<sub>2.5</sub> particles to travel deep into human lungs, enter the bloodstream, and cause direct damage to internal organs. Long-term exposure to PM<sub>2.5</sub> leads to increased incidence of heart and lung diseases, cancers, and premature death. This indicator can help decision-makers determine how many of a city's residents face long-term exposure to dangerous levels of PM<sub>2.5</sub>, and in which neighborhoods these residents live.
 
